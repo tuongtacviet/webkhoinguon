@@ -140,3 +140,25 @@ details.faq p{margin:12px 0 0;color:var(--muted)}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+/* Gallery hinh anh thuc te */
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.gallery figure{margin:0;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:box-shadow .35s ease}
+.gallery figure:hover{box-shadow:0 14px 30px rgba(16,52,94,.18)}
+.gallery img{display:block;width:100%;height:260px;object-fit:cover;cursor:zoom-in;transition:transform .35s ease}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{padding:11px 14px;color:var(--muted);font-size:.88rem;line-height:1.5}
+.gallery-sub{margin:36px 0 16px;color:var(--blue-dark);font-size:1.25rem}
+@media(min-width:700px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1020px){.gallery{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:430px){.gallery img{height:200px}}
+/* Lightbox xem anh lon (mo bang nhan dup) */
+.lightbox{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(10,25,47,.88)}
+.lightbox.is-open{display:flex}
+.lightbox img{max-width:90vw;max-height:90vh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.45);object-fit:contain}
+.lightbox-caption{position:absolute;right:18px;bottom:16px;left:18px;margin:0;color:#fff;font-size:.92rem;text-align:center}
+.lightbox-close,.lightbox-prev,.lightbox-next{position:absolute;display:grid;width:46px;height:46px;place-items:center;color:#fff;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:50%;font-size:1.5rem;line-height:1;cursor:pointer}
+.lightbox-close{top:16px;right:16px}
+.lightbox-prev{top:50%;left:14px;transform:translateY(-50%)}
+.lightbox-next{top:50%;right:14px;transform:translateY(-50%)}
+.lightbox-close:hover,.lightbox-prev:hover,.lightbox-next:hover{background:rgba(255,255,255,.3)}
+
