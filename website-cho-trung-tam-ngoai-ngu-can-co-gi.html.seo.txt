@@ -1,2 +1,0 @@
-TITLE	Website cho trung tâm ngoại ngữ cần có gì: khóa học theo trình độ, lịch học và học phí rõ, giáo viên và học thử miễn phí | Web Khởi Nguồn
-DESC	Website cho trung tâm ngoại ngữ cần có gì: khóa học theo trình độ và độ tuổi, test đầu vào xếp lớp, lịch học và học phí rõ từng khóa, giáo viên có chứng chỉ, học thử miễn phí và đăng ký online giữ chỗ — kèm cách tự kiểm tra trước khi chọn bên làm web.
