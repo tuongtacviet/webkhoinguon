@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopee đổi luật: tính tiền theo lượt hiển thị</title>
+<meta name="description" content="Từ 29/05/2026, Shopee tính tiền quảng cáo theo lượt hiển thị (oCPM): hiện trên 50% màn hình là tính tiền, khách không cần bấm.">
+<link rel="canonical" href="https://webkhoinguon.com/shopee-doi-luat-quang-cao-tinh-tien-theo-luot-hien-thi.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Shopee đổi luật: tính tiền theo lượt hiển thị">
+<meta property="og:description" content="Từ 29/05/2026, Shopee tính tiền quảng cáo theo lượt hiển thị (oCPM): hiện trên 50% màn hình là tính tiền, khách không cần bấm.">
+<meta property="og:url" content="https://webkhoinguon.com/shopee-doi-luat-quang-cao-tinh-tien-theo-luot-hien-thi.html">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#03a84e;--green-deep:#027a3a;--green-soft:#e3f6ea;--gold:#f2a007;--ink:#10231a;--muted:#3e5648;--bg:#f6faf7;--surface:#ffffff;--line:#d9e8dd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--green-deep)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sticky-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;gap:22px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.06rem}
+.brand-mark{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--green);color:#fff;align-items:center;justify-content:center}
+.brand small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.4px}
+.topnav{display:flex;gap:20px;margin-left:auto;flex-wrap:wrap}
+.topnav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.94rem;display:inline-flex;align-items:center;min-height:48px}
+.topnav a:hover{color:var(--green-deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;min-height:48px;border:0;cursor:pointer}
+.btn:hover{background:var(--green-deep)}
+.btn.gold{background:var(--gold);color:#231a00}
+.head-cta{margin-left:6px;white-space:nowrap}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;font-size:1.15rem}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:8px 0 14px}
+.mobile-nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;color:var(--ink);font-weight:600;padding:0 4px}
+.mobile-nav.open{display:block}
+@media(max-width:860px){.topnav,.head-cta{display:none}.nav-toggle{display:inline-flex;align-items:center;justify-content:center}}
+main{padding:34px 0 10px}
+.crumb{font-size:.9rem;color:var(--muted);margin-bottom:14px}
+.crumb a{text-decoration:none}
+.page-head h1{font-size:2rem;line-height:1.25;margin:0 0 10px}
+.page-head p{color:var(--muted);max-width:720px;margin:0}
+.post{max-width:780px;margin:0 auto}
+.post h1{font-size:2.05rem;line-height:1.28;margin:6px 0 10px}
+.post-date{color:var(--muted);font-size:.93rem;margin-bottom:18px}
+.cover{width:100%;height:auto;border-radius:16px;display:block}
+.cover-cap{font-size:.86rem;color:var(--muted);text-align:center;margin:8px 0 22px}
+.post-body p{margin:0 0 16px;font-size:1.04rem;line-height:1.8}
+.post-body h2{font-size:1.45rem;line-height:1.35;color:var(--green-deep);margin:34px 0 14px}
+.post-body h3{font-size:1.18rem;line-height:1.4;margin:26px 0 10px}
+.post-body a{font-weight:600}
+.demo-link{display:block;background:var(--green-soft);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px;text-decoration:none;font-weight:700}
+.cta-box{background:var(--green-soft);border:1px solid var(--line);border-radius:16px;padding:22px;margin:30px 0 8px;text-align:center}
+.cta-box h2{margin:0 0 8px;font-size:1.3rem;color:var(--green-deep)}
+.cta-box p{margin:0 0 16px;color:var(--ink)}
+.cta-box .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.back-list{display:inline-block;margin-top:26px;font-weight:700;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;margin:26px 0 10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.card:hover{box-shadow:0 14px 30px -18px rgba(4,80,40,.35)}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card .in{padding:18px}
+.card .d{font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.card h2{font-size:1.16rem;line-height:1.4;margin:0 0 8px}
+.card p{font-size:.95rem;color:var(--muted);margin:0 0 12px}
+.card .more{font-weight:700;color:var(--green-deep)}
+footer{margin-top:44px;background:#0d2016;color:#d9ecdf;padding:36px 0 30px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+@media(max-width:760px){.foot{grid-template-columns:1fr}}
+footer .brand{color:#fff}
+footer p{font-size:.93rem;color:#b9cec0}
+footer p a{color:#fff}
+.foot-links{display:grid;gap:2px;font-size:.94rem;align-content:start}
+.foot-links a{color:#d9ecdf;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.foot-links a:hover{text-decoration:underline}
+.foot-links a.foot-top-link{display:none}
+@media(max-width:759px){.foot-links a.foot-top-link{display:inline-flex}#backTopPill{display:none}}
+.sticky-cta{display:none}
+@media(max-width:759px){.sticky-cta{display:flex;gap:10px;position:fixed;left:10px;right:10px;bottom:10px;z-index:9998}}
+.sticky-cta .btn{flex:1;padding:12px 8px;font-size:.92rem}
+.sc-zalo{background:#0068ff}
+.quick-contact-bar{position:fixed;right:18px;bottom:18px;z-index:9998;display:flex;flex-direction:column;gap:10px}
+@media(max-width:759px){.quick-contact-bar{display:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Shopee đổi luật: tính tiền theo lượt hiển thị","datePublished":"2026-12-06","dateModified":"2026-12-06","author":{"@type":"Organization","name":"Web Khởi Nguồn","url":"https://webkhoinguon.com"},"publisher":{"@type":"Organization","name":"Web Khởi Nguồn","url":"https://webkhoinguon.com"},"mainEntityOfPage":"https://webkhoinguon.com/shopee-doi-luat-quang-cao-tinh-tien-theo-luot-hien-thi.html"}
+</script>
+</head>
+<body id="top">
+<header class="sticky-head">
+  <div class="wrap">
+    <div class="head-in">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Web Khởi Nguồn<small>.COM</small></span></a>
+      <nav class="topnav" aria-label="Điều hướng chính">
+        <a href="index.html#goi-bao-gom">Gói 686k gồm gì?</a>
+        <a href="index.html#mau-web">Mẫu web theo nghề</a>
+        <a href="index.html#quy-trinh">Quy trình làm thử</a>
+        <a href="website-nang-cap.html">Gói web cao cấp</a>
+        <a href="index.html#faq">Hỏi đáp</a>
+        <a href="bai-viet.html">Bài viết</a>
+        <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
+      </nav>
+      <a class="btn head-cta" href="index.html#dat-lam-web">Đặt làm web</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại">
+      <a href="index.html#goi-bao-gom">Gói 686k gồm gì?</a>
+      <a href="index.html#mau-web">Mẫu web theo nghề</a>
+      <a href="index.html#quy-trinh">Quy trình làm thử</a>
+      <a href="website-nang-cap.html">Gói web cao cấp</a>
+      <a href="index.html#faq">Hỏi đáp</a>
+      <a href="bai-viet.html">Bài viết</a>
+      <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
+      <a href="index.html#dat-lam-web">Đặt làm web</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+
+<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="bai-viet.html">Bài viết</a> › Shopee đổi luật: tính tiền theo lượt hiển thị</div>
+<article class="post">
+  <h1>Shopee đổi luật: tính tiền theo lượt hiển thị</h1>
+  <div class="post-date">📅 Đăng ngày 06/12/2026 — Web Khởi Nguồn</div>
+  <div class="post-body">
+<p>Trước đây Shopee chỉ tính tiền khi khách bấm vào quảng cáo. Từ 29/05/2026, khách chỉ cần LƯỚT QUA là shop đã mất tiền. Luật mới tên là oCPM — tính tiền theo lượt hiển thị — và hầu hết shop nhỏ chưa hiểu nó, vẫn đo quảng cáo bằng click như cũ, nên ngân sách bay nhanh mà không ra đơn.</p>
+<p>Bài này giải thích đúng 1 điểm khác nhau giữa cách tính tiền cũ và mới, vì sao nó khiến shop nhỏ thiệt, và 3 việc phải làm ngay để tiền quảng cáo không đốt vào những lượt hiển thị vô ích.</p>
+
+<h2>oCPM là gì — khác CPC đúng 1 điểm: tính tiền từ lúc hiển thị</h2>
+<p>Cách tính tiền cũ là CPC: khách bấm vào quảng cáo thì shop mới mất tiền, khách chỉ lướt qua thì không mất gì. Cách tính tiền mới là oCPM: sản phẩm hiện trên màn hình của khách — cụ thể là hiện trên 50% màn hình — là tính tiền, khách có bấm hay không cũng vậy. Hiển thị càng nhiều, tiền càng trừ, dù khách không mua gì.</p>
+<p>Điểm này nghe thì nhỏ nhưng đổi hẳn cách tiền quảng cáo chạy: trước đây, một quảng cáo xấu thì ít người bấm, shop mất ít tiền; bây giờ, quảng cáo xấu vẫn hiện lên màn hình của hàng nghìn người, shop mất tiền cho từng lượt hiện đó, dù chẳng ai bấm vào. Ảnh sản phẩm xấu giờ không chỉ làm khách không mua — nó trực tiếp đốt tiền quảng cáo.</p>
+
+<h2>Vì sao ngân sách shop nhỏ "bay" nhanh hơn mà không ra đơn</h2>
+<p>Nhiều shop nhỏ vẫn đo quảng cáo bằng số click, như thời CPC. Dưới luật oCPM, số click không còn nói lên tiền đã mất bao nhiêu — tiền mất theo lượt hiển thị, mà lượt hiển thị thì lớn hơn số click rất nhiều. Shop nhìn báo cáo thấy click ít, tưởng quảng cáo chưa chạy mạnh, trong khi ngân sách đã trừ theo từng lượt hiện.</p>
+<p>Cái bẫy nằm ở ảnh sản phẩm. Quảng cáo hiển thị càng nhiều thì tiền trừ càng nhanh; ảnh xấu, mờ, không nổi bật thì khách lướt qua không bấm, nhưng tiền vẫn trừ đều. Nói thẳng: ảnh xấu bằng tiền đốt. Shop nào chưa tối ưu ảnh mà vẫn chạy quảng cáo hiển thị như cũ thì ngân sách bay nhanh là đúng luật, không phải sàn tính sai.</p>
+
+<h2>3 việc phải làm ngay</h2>
+<p><strong>Việc 1: Tối ưu ảnh sản phẩm trước khi chạy quảng cáo.</strong> Dưới luật oCPM, ảnh là thứ đầu tiên khách thấy và là thứ quyết định tiền quảng cáo có ra đơn hay không. Ảnh rõ, sáng, sản phẩm nổi bật, đúng mẫu thật — khách dừng lại bấm vào thì tiền hiển thị mới có cơ hội thành đơn. Ảnh xấu thì mỗi lượt hiển thị là một lần mất tiền vô ích. Làm ảnh xong mới chạy quảng cáo, đừng chạy rồi mới sửa ảnh.</p>
+<p><strong>Việc 2: Theo dõi ROAS thay vì chỉ đếm click.</strong> ROAS là doanh thu thu về trên mỗi đồng quảng cáo đã chi — con số thật sự nói quảng cáo có lãi hay không. Dưới luật oCPM, đếm click không còn đủ: click ít không có nghĩa là tiền ít, mà phải nhìn doanh thu trên tiền đã chi. Quảng cáo nào ROAS thấp thì dừng, dồn tiền sang quảng cáo nào ROAS cao.</p>
+<p><strong>Việc 3: Đặt ngân sách ngày chặt.</strong> Vì tiền trừ theo lượt hiển thị, ngân sách ngày có thể hết nhanh hơn shop tưởng — nhất là khi quảng cáo hiện nhiều mà không ra đơn. Đặt giới hạn ngân sách ngày ở mức shop chịu được, theo dõi mỗi ngày, đừng để một ngày chạy quảng cáo đốt hết tiền của cả tuần.</p>
+
+<h2>Bằng chứng luật sàn đổi theo ý sàn — chương trình "Duy trì hiển thị" từng định trừ 1% doanh thu tự động</h2>
+<p>Cùng đợt đổi luật 29/05/2026, Shopee từng dự kiến triển khai chương trình "Duy trì hiển thị": tự động trích 1% doanh thu của đơn thành công để nạp vào tài khoản quảng cáo hiển thị. Nghĩa là sàn từng định trừ tiền tự động từ doanh thu của shop, không cần shop bấm xác nhận. Chương trình này sau đó đã bị hoãn, sau khi Ủy ban Cạnh tranh Quốc gia yêu cầu rà soát (thông tin cập nhật khoảng 30/11/2026).</p>
+<p>Chuyện này đáng nhớ vì nó cho thấy luật sàn đổi theo ý sàn: hôm nay tính tiền theo hiển thị, ngày mai có thể thêm một khoản trích tự động nữa. Shop bán hoàn toàn trên sàn thì không có quyền mặc cả với luật đó — luật đổi, shop chỉ có cách thích nghi hoặc chịu thiệt.</p>
+
+<h2>Web riêng — nơi shop tự quyết luật của mình</h2>
+<p>Tiền quảng cáo giờ phụ thuộc vào chất lượng gian hàng: ảnh đẹp, gian hàng tốt thì tiền hiển thị mới ra đơn. Nhưng dù gian hàng có tốt đến đâu, luật tính tiền vẫn là của sàn, và sàn có thể đổi bất cứ lúc nào. Web riêng là nơi shop tự quyết luật của mình: khách vào web của shop, đặt hàng thẳng, shop không trả tiền cho từng lượt hiển thị hay từng cú bấm chuột nữa.</p>
+<p>Web Khởi Nguồn làm web trọn gói 686.000đ (giá gốc 2.000.000đ): tên miền năm đầu, hosting và SSL, web 1–5 trang theo yêu cầu, chuẩn mobile, có giỏ hàng và form đặt hàng, bàn giao trong 1–3 ngày, kèm hướng dẫn sử dụng chi tiết từ A–Z và bảo hành kỹ thuật trọn đời. Làm thử trước, hài lòng mới thanh toán, không cần cọc. Bạn có thể xem chi tiết bảng giá tại <a href="index.html#bang-gia">Bảng giá</a>, xem gói dịch vụ gồm những gì tại <a href="index.html#goi-bao-gom">Gói dịch vụ</a>, hoặc nếu cần thêm tính năng riêng, hãy xem thêm tại <a href="website-nang-cap.html">Nâng cấp website</a>. Nếu cần đặt làm web, hãy đặt tại <a href="index.html#dat-lam-web">Đặt làm web</a>.</p>
+<p>Một lưu ý thật: web riêng không thay được việc tối ưu ảnh và đo ROAS — shop vẫn phải làm 3 việc trên cho gian hàng trên sàn. Web chỉ giải quyết phần luật chơi: trên web của mình, shop không bị tính tiền theo lượt hiển thị, không sợ sàn đổi luật bất ngờ. Quảng cáo trên sàn vẫn cần, nhưng khách mua rồi thì quay lại web của shop, lần sau không tốn thêm tiền quảng cáo nữa.</p>
+
+<h2>Checklist gói gọn</h2>
+<p><strong>Luật mới cần nhớ:</strong> từ 29/05/2026, Shopee tính tiền quảng cáo theo lượt hiển thị (oCPM) — sản phẩm hiện trên 50% màn hình là tính tiền, khách không cần bấm. Chương trình "Duy trì hiển thị" (tự trích 1% doanh thu đơn thành công) đã bị hoãn sau khi Ủy ban Cạnh tranh Quốc gia yêu cầu rà soát.</p>
+<p><strong>3 việc làm ngay:</strong> tối ưu ảnh sản phẩm trước khi chạy quảng cáo (ảnh xấu = tiền đốt); theo dõi ROAS thay vì chỉ đếm click; đặt ngân sách ngày chặt và theo dõi mỗi ngày.</p>
+<p><em>Nguồn tham khảo: dreamagency.vn — phân tích oCPM Shopee (hiệu lực 29/05/2026); TUKI GROUP — reel về luật quảng cáo mới (23/11/2026); VCCI (cập nhật ~30/11/2026) — chương trình "Duy trì hiển thị" bị hoãn sau khi Ủy ban Cạnh tranh Quốc gia yêu cầu rà soát; Kênh Người Bán Shopee (thông báo oCPM và chương trình hiển thị).</em></p>
+
+  </div>
+  <div class="cta-box">
+    <h2>Muốn quảng cáo không còn đốt tiền vào lượt hiển thị vô ích?</h2>
+    <p>Xem trước các mẫu demo theo ngành nghề, ưng mẫu nào làm mẫu đó — trọn gói 686.000đ, xem mẫu trước khi quyết định. Khách mua rồi quay lại web của shop, lần sau không tốn thêm tiền quảng cáo.</p>
+    <div class="row">
+      <a class="btn" href="mau-web.html">Xem thư viện mẫu web</a>
+      <a class="btn gold" href="index.html#dat-lam-web">Đặt làm web 686.000đ</a>
+    </div>
+  </div>
+  <a class="back-list" href="bai-viet.html">← Quay lại danh sách bài viết</a>
+</article>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Web Khởi Nguồn</span></a>
+      <p>Dịch vụ làm website - Landingpage trọn gói 686.000đ cho cửa hàng, dịch vụ và doanh nghiệp nhỏ tại Việt Nam. Trang web chính thức: <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a> — thuộc hệ sinh thái tăng tương tác mạng xã hội tại <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>.</p>
+    </div>
+    <nav class="foot-links" aria-label="Liên kết chân trang">
+      <a href="#top" class="foot-top-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆ Lên đầu trang</a>
+      <a href="index.html#goi-bao-gom">Gói bao gồm</a>
+      <a href="index.html#ai-can-web">Ai cần website?</a>
+      <a href="index.html#bang-gia">Bảng giá</a>
+      <a href="mau-web.html">Mẫu web</a>
+      <a href="index.html#dat-lam-web">Đặt làm web</a>
+      <a href="gioi-thieu.html">Giới thiệu</a>
+      <a href="bai-viet.html">Bài viết</a>
+      <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
+      <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a>
+      <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>
+    </nav>
+  </div>
+</footer>
+<div class="sticky-cta">
+  <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener" aria-label="Chat Zalo tư vấn">💬 Chat Zalo Tư Vấn</a>
+  <a class="btn gold" href="index.html#dat-lam-web" aria-label="Đăng ký làm web 686.000đ">⚡ Đăng Ký 686k</a>
+</div>
+<div class="quick-contact-bar">
+  <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener">💬 Chat Zalo 0868.895.144</a>
+  <a class="btn gold" href="index.html#dat-lam-web">⚡ Giữ suất 686k</a>
+</div>
+<a id="backTopPill" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#027a3a;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
+<script>
+document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('mobileNav').classList.toggle('open');});
+</script>
+</body>
+</html>
