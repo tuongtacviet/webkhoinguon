@@ -123,7 +123,7 @@ function route(){
  const bc=document.createElement('div');bc.className='wrap breadcrumb';bc.setAttribute('role','navigation');bc.setAttribute('aria-label','Đường dẫn phân cấp');
  const add=(href,t)=>{const a=document.createElement('a');a.href=href;a.textContent=t;bc.append(a,' / ')};
  add('index.html','Trang chủ');
- if(name.startsWith('bai-'))add('kien-thuc.html','Bài viết');else if(name.startsWith('thiet-ke-'))add('dich-vu.html','Dịch vụ');
+ if(name.startsWith('bai-')||name==='tiktok-shop-qua-chao-shop-moi-60-ngay.html')add('kien-thuc.html','Bài viết');else if(name.startsWith('thiet-ke-'))add('dich-vu.html','Dịch vụ');
  const cur=document.createElement('span');cur.textContent=main.querySelector('h1')?.textContent||'Tìm hiểu thêm về chúng tôi';cur.setAttribute('aria-current','page');bc.append(cur);main.prepend(bc);
  }
  const q=new URLSearchParams(query),service=document.querySelector('#service'),sample=document.querySelector('#sample'),plan=q.get('plan');
