@@ -2027,12 +2027,13 @@
       const formFeedback = document.getElementById('form-feedback');
 
       if (conversionForm && formFeedback) {
-        conversionForm.addEventListener('submit', function (e) {
+        conversionForm.addEventListener('submit', async function (e) {
           e.preventDefault();
           const nameVal = (document.getElementById('input-name').value || '').trim();
           const phoneVal = (document.getElementById('input-phone').value || '').trim();
           const serviceVal = document.getElementById('input-service').value;
           const timeVal = document.getElementById('input-time').value;
+          const submitBtn = document.getElementById('submit-form-btn');
 
           formFeedback.style.display = 'block';
 
@@ -2044,16 +2045,34 @@
             return;
           }
 
-          formFeedback.style.backgroundColor = '#ECFDF5';
-          formFeedback.style.borderColor = '#A7F3D0';
-          formFeedback.style.color = '#065F46';
-
-          if (currentMode === 'booking') {
-            formFeedback.innerHTML = '✅ <strong>Đã đặt lịch thành công!</strong> Chào <strong>' + nameVal + '</strong>, lịch họp tư vấn 1-1 về <em>' + serviceVal + '</em> vào khung giờ <strong>' + timeVal + '</strong> đã được ghi nhận. Chuyên viên Web Khởi Nguồn sẽ gửi lời mời qua Zalo <strong>' + phoneVal + '</strong> trong ít phút.';
-          } else {
-            formFeedback.innerHTML = '✅ <strong>Gửi yêu cầu thành công!</strong> Cảm ơn <strong>' + nameVal + '</strong>, bộ giao diện mẫu và bảng dự toán chi tiết cho <em>' + serviceVal + '</em> đang được gửi tới Zalo <strong>' + phoneVal + '</strong> của bạn.';
+          if (submitBtn) { submitBtn.disabled = true; }
+          formFeedback.style.backgroundColor = '#EFF6FF';
+          formFeedback.style.borderColor = '#BFDBFE';
+          formFeedback.style.color = '#1E40AF';
+          formFeedback.textContent = 'Đang gửi yêu cầu...';
+          try {
+            var payload = { name: nameVal, phone: phoneVal, industry: 'Khác', service: serviceVal, sample: '', note: (currentMode === 'booking' ? 'Đặt lịch tư vấn 1-1: ' + timeVal : ''), plan: serviceVal };
+            var r = await fetch('https://script.google.com/macros/s/AKfycbytCkNwFImGucb6VTUG-bqf7bA0LIhHghqbEcG6c2EOMm_NH7l8uI7hfNajwdREYvvG/exec', { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(payload) });
+            var j = await r.json();
+            if (j.ok) {
+              formFeedback.style.backgroundColor = '#ECFDF5';
+              formFeedback.style.borderColor = '#A7F3D0';
+              formFeedback.style.color = '#065F46';
+              formFeedback.innerHTML = '✅ <strong>Đã nhận yêu cầu của bạn!</strong> Mã đơn: <strong>' + j.maWEB + '</strong>. Cảm ơn <strong>' + nameVal + '</strong>, chúng tôi sẽ liên hệ qua Zalo <strong>' + phoneVal + '</strong> để xác nhận.';
+              conversionForm.reset();
+            } else {
+              formFeedback.style.backgroundColor = '#FEF2F2';
+              formFeedback.style.borderColor = '#FECACA';
+              formFeedback.style.color = '#991B1B';
+              formFeedback.textContent = 'Không gửi được yêu cầu (' + (j.error || 'lỗi không rõ') + '). Vui lòng thử lại hoặc nhắn Zalo 0868 895 144.';
+            }
+          } catch (err) {
+            formFeedback.style.backgroundColor = '#FEF2F2';
+            formFeedback.style.borderColor = '#FECACA';
+            formFeedback.style.color = '#991B1B';
+            formFeedback.textContent = 'Không gửi được yêu cầu. Vui lòng thử lại hoặc nhắn Zalo 0868 895 144.';
           }
-          conversionForm.reset();
+          if (submitBtn) { submitBtn.disabled = false; }
         });
       }
     })();
