@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--green:#03a84e;--green-deep:#027a3a;--green-soft:#e3f6ea;--gold:#f2a007;--ink:#10231a;--muted:#3e5648;--bg:#f6faf7;--surface:#ffffff;--line:#d9e8dd}
+:root{--green:#1556a0;--green-deep:#103b70;--green-soft:#eaf2fc;--gold:#f59e0b;--ink:#17243a;--muted:#475569;--bg:#ffffff;--surface:#ffffff;--line:#e2e8f0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
@@ -60,21 +60,21 @@ main{padding:34px 0 10px}
 .back-list{display:inline-block;margin-top:26px;font-weight:700;text-decoration:none}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;margin:26px 0 10px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
-.card:hover{box-shadow:0 14px 30px -18px rgba(4,80,40,.35)}
+.card:hover{box-shadow:0 14px 30px -18px rgba(21,86,160,.35)}
 .card img{width:100%;height:200px;object-fit:cover;display:block}
 .card .in{padding:18px}
 .card .d{font-size:.85rem;color:var(--muted);margin-bottom:6px}
 .card h2{font-size:1.16rem;line-height:1.4;margin:0 0 8px}
 .card p{font-size:.95rem;color:var(--muted);margin:0 0 12px}
 .card .more{font-weight:700;color:var(--green-deep)}
-footer{margin-top:44px;background:#0d2016;color:#d9ecdf;padding:36px 0 30px}
+footer{margin-top:44px;background:#17243a;color:#dbeafe;padding:36px 0 30px}
 .foot{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
 @media(max-width:760px){.foot{grid-template-columns:1fr}}
 footer .brand{color:#fff}
-footer p{font-size:.93rem;color:#b9cec0}
+footer p{font-size:.93rem;color:#cbd5e1}
 footer p a{color:#fff}
 .foot-links{display:grid;gap:2px;font-size:.94rem;align-content:start}
-.foot-links a{color:#d9ecdf;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.foot-links a{color:#dbeafe;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
 .foot-links a:hover{text-decoration:underline}
 .foot-links a.foot-top-link{display:none}
 @media(max-width:759px){.foot-links a.foot-top-link{display:inline-flex}#backTopPill{display:none}}
@@ -90,37 +90,10 @@ footer p a{color:#fff}
 </script>
 </head>
 <body id="top">
-<header class="sticky-head">
-  <div class="wrap">
-    <div class="head-in">
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Web Khởi Nguồn<small>.COM</small></span></a>
-      <nav class="topnav" aria-label="Điều hướng chính">
-        <a href="index.html#goi-bao-gom">Gói 686k gồm gì?</a>
-        <a href="index.html#mau-web">Mẫu web theo nghề</a>
-        <a href="index.html#quy-trinh">Quy trình làm thử</a>
-        <a href="website-nang-cap.html">Gói web cao cấp</a>
-        <a href="index.html#faq">Hỏi đáp</a>
-        <a href="bai-viet.html">Bài viết</a>
-        <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
-      </nav>
-      <a class="btn head-cta" href="index.html#dat-lam-web">Đặt làm web</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
-    </div>
-    <nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại">
-      <a href="index.html#goi-bao-gom">Gói 686k gồm gì?</a>
-      <a href="index.html#mau-web">Mẫu web theo nghề</a>
-      <a href="index.html#quy-trinh">Quy trình làm thử</a>
-      <a href="website-nang-cap.html">Gói web cao cấp</a>
-      <a href="index.html#faq">Hỏi đáp</a>
-      <a href="bai-viet.html">Bài viết</a>
-      <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
-      <a href="index.html#dat-lam-web">Đặt làm web</a>
-    </nav>
-  </div>
-</header>
+<header class="sticky-head"><div class="wrap"><div class="head-in"><a class="brand" href="index.html"><span>WEB KHỞI NGUỒN<small>Khởi đầu kinh doanh số</small></span></a><nav class="topnav" aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav><a class="btn head-cta" href="website-nang-cap.html">Đặt làm web</a><button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button></div><nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a><a href="website-nang-cap.html">Đặt làm web</a></nav></div></header>
 <main class="wrap">
 
-<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="bai-viet.html">Bài viết</a> › Website cho tiệm bánh cần có gì: đặt bánh theo mẫu, giao đúng giờ, khách đặt lại không cần gọi điện</div>
+<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="index.html#kien-thuc.html">Bài viết</a> › Website cho tiệm bánh cần có gì: đặt bánh theo mẫu, giao đúng giờ, khách đặt lại không cần gọi điện</div>
 <article class="post">
   <h1>Website cho tiệm bánh cần có gì: đặt bánh theo mẫu, giao đúng giờ, khách đặt lại không cần gọi điện</h1>
   <div class="post-date">📅 Đăng ngày 16/11/2026 — Web Khởi Nguồn</div>
@@ -156,7 +129,7 @@ footer p a{color:#fff}
 <p><strong>Khách đặt bánh sinh nhật gấp</strong> — người vừa nhớ ra sinh nhật con vào cuối tuần, hay cần một chiếc bánh giao trước giờ tiệc tối nay — vào web của bạn với mục đích rất thực dụng: xem mẫu bánh nào còn làm kịp, chọn size, chọn giờ giao gần nhất, đặt xong trong một phút rồi tắt đi. Với nhóm này, mẫu bánh có sẵn, giờ giao, giá theo size và giỏ hàng đặt nhanh là quan trọng nhất; họ quyết trong vài giây bằng cảm xúc, thấy bánh giống mẫu, giao kịp giờ là bấm đặt, không cần đọc dài, không cần tư vấn nhiều. Nhóm này cũng là nhóm quay lại thường xuyên nhất — mỗi lần nhà có sinh nhật là một lần họ mở lại web của bạn.</p>
 <p><strong>Khách đặt bánh định kỳ</strong> — quán cà phê đặt bánh ngọt mỗi tuần, công ty đặt bánh sinh nhật nhân viên hàng tháng, gia đình đặt bánh vào mỗi dịp lễ — lại vào web với tâm thế dò xét. Họ đọc kỹ mẫu bánh, so sánh size và giá, xem bánh giao tới có giống mẫu không và đọc đánh giá của người từng đặt cho dịp giống mình trước khi quyết định. Với nhóm này, đặt bánh theo mẫu, giá theo size, ghi chú dị ứng và đánh giá ghi rõ mẫu bánh và giờ giao là bốn thứ quan trọng nhất; thiếu một trong bốn, họ sẽ sang tiệm khác. Hiểu hai hành vi này, bạn sẽ biết vì sao website tiệm bánh phải vừa có đủ mẫu bánh có sẵn, giờ giao và đặt nhanh cho khách đặt gấp, vừa có giá theo size, ghi chú dị ứng và đánh giá rõ ràng cho khách đặt định kỳ — thiếu một phía là mất một nửa cơ hội.</p>
 <h2>Gói website trọn gói 686.000đ tại Web Khởi Nguồn gồm những gì cho tiệm bánh?</h2>
-<p>Nghe giá 686.000đ, nhiều chủ tiệm nghi ngờ ngay: rẻ vậy thì web làm ra chắc chỉ để "cho có", được vài hôm lại lỗi. Nghi ngờ đó có cơ sở nếu giá rẻ đến từ việc cắt xén tính năng. Còn ở đây, giá thấp đến từ cách làm: tiệm nhỏ chỉ cần một website bán hàng đúng nhu cầu, cấu trúc trang cho cửa hàng bán bánh đã được đóng gói thành quy trình chuẩn, đội ngũ không phải ngồi lập trình lại từ con số không cho từng khách, nên chi phí dồn vào đúng phần nội dung và giao diện riêng của tiệm bạn. Bạn có thể xem chi tiết tại <a href="index.html#bang-gia">bảng giá</a> và mục <a href="index.html#goi-bao-gom">gói 686.000đ gồm những gì</a> trên trang chủ.</p>
+<p>Nghe giá 686.000đ, nhiều chủ tiệm nghi ngờ ngay: rẻ vậy thì web làm ra chắc chỉ để "cho có", được vài hôm lại lỗi. Nghi ngờ đó có cơ sở nếu giá rẻ đến từ việc cắt xén tính năng. Còn ở đây, giá thấp đến từ cách làm: tiệm nhỏ chỉ cần một website bán hàng đúng nhu cầu, cấu trúc trang cho cửa hàng bán bánh đã được đóng gói thành quy trình chuẩn, đội ngũ không phải ngồi lập trình lại từ con số không cho từng khách, nên chi phí dồn vào đúng phần nội dung và giao diện riêng của tiệm bạn. Bạn có thể xem chi tiết tại <a href="website-nang-cap.html">bảng giá</a> và mục <a href="website-nang-cap.html">gói 686.000đ gồm những gì</a> trên trang chủ.</p>
 <p>Cụ thể với một tiệm bánh, gói làm web bán hàng 686.000đ (giá gốc 2.000.000đ) bàn giao gồm: website theo đúng ngành bánh, với trang giới thiệu tiệm, trang sản phẩm xếp bánh theo dịp và theo mẫu, giá theo size, ngày và khung giờ giao, trang liên hệ; giỏ hàng và đặt hàng COD để khách đặt xong trong vài lần chạm, nhận bánh mới trả tiền; cụm nút gọi — Zalo — bản đồ nổi một chạm để khách hỏi nhanh "mẫu này còn làm kịp giờ tiệc không" và tìm đường tới tiệm. Web dựng xong trong 1–3 ngày, bảo hành kỹ thuật trọn đời. Chính sách làm thử trước, hài lòng mới thanh toán, không cần đặt cọc — bạn xem trước bản dựng của chính tiệm mình rồi mới quyết định. Khi tiệm mở thêm chi nhánh hay cần bán hàng bài bản hơn, bạn có thể nâng cấp lên <a href="website-nang-cap.html">gói website cao cấp</a> mà không phải làm lại từ đầu.</p>
 <h2>Cách tự kiểm tra một website tiệm bánh trước khi quyết định làm</h2>
 <p>Dù bạn làm web ở đâu, hãy tự kiểm tra bằng trải nghiệm của chính khách hàng, với bốn bước đơn giản sau. Bước một: lấy điện thoại của bạn, bật 4G, đóng vai một khách cần một chiếc bánh sinh nhật giao tối nay. Đếm số lần chạm từ lúc trang mở tới lúc bạn đặt xong đơn — nếu phải qua quá 4 đến 5 lần chạm, hoặc phải nhắn tin hỏi giá, hỏi size và hỏi giờ giao thì mới mua được, trang đó đang làm mất đơn mỗi ngày. Bước hai: thử chọn một mẫu bánh theo dịp, xem giá theo size, số người ăn vừa và ô ghi chữ lên bánh có hiện rõ không; thử đặt một mẫu bánh cần đặt trước 24 giờ vào giờ giao tối nay, xem web có báo lại và gợi ý mẫu bánh có sẵn giao trong 2 giờ không. Bước ba: thử đặt một chiếc bánh giao trong ngày, xem form có ô ngày giao, ô khung giờ giao, ô ghi chú dị ứng, tên người nhận không; gửi thử một đơn hàng qua giỏ hàng COD, xem thông tin có tới tay bạn đầy đủ tên, số điện thoại, địa chỉ, mẫu bánh, size và giờ giao khách đã chọn không. Bước bốn: bấm thử nút gọi và nút Zalo ngay trên trang, xem có ra đúng số của tiệm không; mở lại trang bằng 4G vào đúng giờ cao điểm tối, xem trang và ảnh bánh có hiện nhanh không — khách của bạn cũng đang mở trang trong đúng điều kiện như vậy, thường là lúc họ vừa nhớ ra sinh nhật người thân vào cuối tuần và cần đặt bánh gấp.</p>
@@ -171,7 +144,7 @@ footer p a{color:#fff}
       <a class="btn gold" href="index.html#dat-lam-web">Đặt làm web 686.000đ</a>
     </div>
   </div>
-  <a class="back-list" href="bai-viet.html">← Quay lại danh sách bài viết</a>
+  <a class="back-list" href="index.html#kien-thuc.html">← Quay lại danh sách bài viết</a>
 </article>
 
 </main>
@@ -183,13 +156,13 @@ footer p a{color:#fff}
     </div>
     <nav class="foot-links" aria-label="Liên kết chân trang">
       <a href="#top" class="foot-top-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆ Lên đầu trang</a>
-      <a href="index.html#goi-bao-gom">Gói bao gồm</a>
-      <a href="index.html#ai-can-web">Ai cần website?</a>
-      <a href="index.html#bang-gia">Bảng giá</a>
+      <a href="website-nang-cap.html">Gói bao gồm</a>
+      <a href="index.html#dich-vu.html">Ai cần website?</a>
+      <a href="website-nang-cap.html">Bảng giá</a>
       <a href="mau-web.html">Mẫu web</a>
       <a href="index.html#dat-lam-web">Đặt làm web</a>
-      <a href="gioi-thieu.html">Giới thiệu</a>
-      <a href="bai-viet.html">Bài viết</a>
+      <a href="index.html#gioi-thieu.html">Giới thiệu</a>
+      <a href="index.html#kien-thuc.html">Bài viết</a>
       <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
       <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a>
       <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>
@@ -204,7 +177,7 @@ footer p a{color:#fff}
   <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener">💬 Chat Zalo 0868.895.144</a>
   <a class="btn gold" href="index.html#dat-lam-web">⚡ Giữ suất 686k</a>
 </div>
-<a id="backTopPill" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#027a3a;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
+<a id="backTopPill" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#103b70;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
 <script>
 document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('mobileNav').classList.toggle('open');});
 </script>

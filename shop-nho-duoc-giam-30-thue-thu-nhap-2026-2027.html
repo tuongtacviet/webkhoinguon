@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--green:#03a84e;--green-deep:#027a3a;--green-soft:#e3f6ea;--gold:#f2a007;--ink:#10231a;--muted:#3e5648;--bg:#f6faf7;--surface:#ffffff;--line:#d9e8dd}
+:root{--green:#1556a0;--green-deep:#103b70;--green-soft:#eaf2fc;--gold:#f59e0b;--ink:#17243a;--muted:#475569;--bg:#ffffff;--surface:#ffffff;--line:#e2e8f0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
@@ -59,21 +59,21 @@ main{padding:34px 0 10px}
 .back-list{display:inline-block;margin-top:26px;font-weight:700;text-decoration:none}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;margin:26px 0 10px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
-.card:hover{box-shadow:0 14px 30px -18px rgba(4,80,40,.35)}
+.card:hover{box-shadow:0 14px 30px -18px rgba(21,86,160,.35)}
 .card img{width:100%;height:200px;object-fit:cover;display:block}
 .card .in{padding:18px}
 .card .d{font-size:.85rem;color:var(--muted);margin-bottom:6px}
 .card h2{font-size:1.16rem;line-height:1.4;margin:0 0 8px}
 .card p{font-size:.95rem;color:var(--muted);margin:0 0 12px}
 .card .more{font-weight:700;color:var(--green-deep)}
-footer{margin-top:44px;background:#0d2016;color:#d9ecdf;padding:36px 0 30px}
+footer{margin-top:44px;background:#17243a;color:#dbeafe;padding:36px 0 30px}
 .foot{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
 @media(max-width:760px){.foot{grid-template-columns:1fr}}
 footer .brand{color:#fff}
-footer p{font-size:.93rem;color:#b9cec0}
+footer p{font-size:.93rem;color:#cbd5e1}
 footer p a{color:#fff}
 .foot-links{display:grid;gap:2px;font-size:.94rem;align-content:start}
-.foot-links a{color:#d9ecdf;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.foot-links a{color:#dbeafe;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
 .foot-links a:hover{text-decoration:underline}
 .foot-links a.foot-top-link{display:none}
 @media(max-width:759px){.foot-links a.foot-top-link{display:inline-flex}#backTopPill{display:none}}
@@ -89,37 +89,10 @@ footer p a{color:#fff}
 </script>
 </head>
 <body id="top">
-<header class="sticky-head">
-  <div class="wrap">
-    <div class="head-in">
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Web Khởi Nguồn<small>.COM</small></span></a>
-      <nav class="topnav" aria-label="Điều hướng chính">
-        <a href="index.html#goi-bao-gom">Gói 686k gồm gì?</a>
-        <a href="index.html#mau-web">Mẫu web theo nghề</a>
-        <a href="index.html#quy-trinh">Quy trình làm thử</a>
-        <a href="website-nang-cap.html">Gói web cao cấp</a>
-        <a href="index.html#faq">Hỏi đáp</a>
-        <a href="bai-viet.html">Bài viết</a>
-        <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
-      </nav>
-      <a class="btn head-cta" href="index.html#order-form">Đặt làm web</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
-    </div>
-    <nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại">
-      <a href="index.html#goi-bao-gom">Gói 686k gồm gì?</a>
-      <a href="index.html#mau-web">Mẫu web theo nghề</a>
-      <a href="index.html#quy-trinh">Quy trình làm thử</a>
-      <a href="website-nang-cap.html">Gói web cao cấp</a>
-      <a href="index.html#faq">Hỏi đáp</a>
-      <a href="bai-viet.html">Bài viết</a>
-      <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
-      <a href="index.html#order-form">Đặt làm web</a>
-    </nav>
-  </div>
-</header>
+<header class="sticky-head"><div class="wrap"><div class="head-in"><a class="brand" href="index.html"><span>WEB KHỞI NGUỒN<small>Khởi đầu kinh doanh số</small></span></a><nav class="topnav" aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav><a class="btn head-cta" href="website-nang-cap.html">Đặt làm web</a><button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button></div><nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a><a href="website-nang-cap.html">Đặt làm web</a></nav></div></header>
 <main class="wrap">
 
-<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="bai-viet.html">Bài viết</a> › Shop nhỏ được giảm 30% thuế thu nhập 2026–2027: 2 ngưỡng cần nhớ</div>
+<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="index.html#kien-thuc.html">Bài viết</a> › Shop nhỏ được giảm 30% thuế thu nhập 2026–2027: 2 ngưỡng cần nhớ</div>
 <article class="post">
   <h1>Shop nhỏ được giảm 30% thuế thu nhập 2026–2027: 2 ngưỡng cần nhớ</h1>
   <div class="post-date">📅 Đăng ngày 05/12/2026 — Web Khởi Nguồn</div>
@@ -141,7 +114,7 @@ footer p a{color:#fff}
 
 <h2>Bán đa kênh thì web riêng giúp cộng doanh thu cho đúng</h2>
 <p>Shop bán càng nhiều kênh thì việc cộng doanh thu càng dễ sai: đơn trên sàn, đơn khách nhắn Facebook, đơn khách đặt qua livestream, đơn khách quen chuyển khoản trực tiếp — mỗi nơi một sổ, cuối năm cộng lại vừa thiếu vừa thừa. Web riêng là nơi gom đơn và lưu thông tin khách hàng của chính shop: mọi đơn đặt qua web đều có mã, có lịch sử, cuối năm mở ra là cộng được ngay, không phải đi lục từng tin nhắn.</p>
-<p>Web Khởi Nguồn làm web trọn gói 686.000đ (giá gốc 2.000.000đ): tên miền năm đầu, hosting và SSL, web 1–5 trang theo yêu cầu, chuẩn mobile, có giỏ hàng và form đặt hàng, bàn giao trong 1–3 ngày, kèm hướng dẫn sử dụng chi tiết từ A–Z và bảo hành kỹ thuật trọn đời. Làm thử trước, hài lòng mới thanh toán, không cần cọc. Bạn có thể xem chi tiết bảng giá tại <a href="index.html#bang-gia">Bảng giá</a>, xem gói dịch vụ gồm những gì tại <a href="index.html#goi-bao-gom">Gói dịch vụ</a>, hoặc nếu cần thêm tính năng riêng, hãy xem thêm tại <a href="website-nang-cap.html">Nâng cấp website</a>. Nếu cần đặt làm web, hãy đặt tại <a href="index.html#order-form">Đặt làm web</a>.</p>
+<p>Web Khởi Nguồn làm web trọn gói 686.000đ (giá gốc 2.000.000đ): tên miền năm đầu, hosting và SSL, web 1–5 trang theo yêu cầu, chuẩn mobile, có giỏ hàng và form đặt hàng, bàn giao trong 1–3 ngày, kèm hướng dẫn sử dụng chi tiết từ A–Z và bảo hành kỹ thuật trọn đời. Làm thử trước, hài lòng mới thanh toán, không cần cọc. Bạn có thể xem chi tiết bảng giá tại <a href="website-nang-cap.html">Bảng giá</a>, xem gói dịch vụ gồm những gì tại <a href="website-nang-cap.html">Gói dịch vụ</a>, hoặc nếu cần thêm tính năng riêng, hãy xem thêm tại <a href="website-nang-cap.html">Nâng cấp website</a>. Nếu cần đặt làm web, hãy đặt tại <a href="website-nang-cap.html">Đặt làm web</a>.</p>
 <p>Một lưu ý thật: web chỉ giúp shop lưu đơn và cộng doanh thu cho đúng, không thay được việc kê khai và nộp thuế đúng quy định. Ngưỡng nào, mẫu nào, hạn nào — cuối cùng vẫn phải đối chiếu văn bản gốc và hỏi cơ quan thuế hoặc kế toán. Web làm cho việc đối chiếu dễ hơn, còn quyết định kê khai vẫn là của shop.</p>
 
 <h2>Checklist gói gọn</h2>
@@ -156,10 +129,10 @@ footer p a{color:#fff}
     <p>Xem trước các mẫu demo theo ngành nghề, ưng mẫu nào làm mẫu đó — trọn gói 686.000đ, xem mẫu trước khi quyết định. Đơn mọi kênh gom về một web, cuối năm cộng doanh thu là ra ngay.</p>
     <div class="row">
       <a class="btn" href="mau-web.html">Xem thư viện mẫu web</a>
-      <a class="btn gold" href="index.html#order-form">Đặt làm web 686.000đ</a>
+      <a class="btn gold" href="website-nang-cap.html">Đặt làm web 686.000đ</a>
     </div>
   </div>
-  <a class="back-list" href="bai-viet.html">← Quay lại danh sách bài viết</a>
+  <a class="back-list" href="index.html#kien-thuc.html">← Quay lại danh sách bài viết</a>
 </article>
 
 </main>
@@ -171,13 +144,13 @@ footer p a{color:#fff}
     </div>
     <nav class="foot-links" aria-label="Liên kết chân trang">
       <a href="#top" class="foot-top-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆ Lên đầu trang</a>
-      <a href="index.html#goi-bao-gom">Gói bao gồm</a>
-      <a href="index.html#ai-can-web">Ai cần website?</a>
-      <a href="index.html#bang-gia">Bảng giá</a>
+      <a href="website-nang-cap.html">Gói bao gồm</a>
+      <a href="index.html#dich-vu.html">Ai cần website?</a>
+      <a href="website-nang-cap.html">Bảng giá</a>
       <a href="mau-web.html">Mẫu web</a>
-      <a href="index.html#order-form">Đặt làm web</a>
-      <a href="gioi-thieu.html">Giới thiệu</a>
-      <a href="bai-viet.html">Bài viết</a>
+      <a href="website-nang-cap.html">Đặt làm web</a>
+      <a href="index.html#gioi-thieu.html">Giới thiệu</a>
+      <a href="index.html#kien-thuc.html">Bài viết</a>
       <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
       <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a>
       <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>
@@ -186,13 +159,13 @@ footer p a{color:#fff}
 </footer>
 <div class="sticky-cta">
   <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener" aria-label="Chat Zalo tư vấn">💬 Chat Zalo Tư Vấn</a>
-  <a class="btn gold" href="index.html#order-form" aria-label="Đăng ký làm web 686.000đ">⚡ Đăng Ký 686k</a>
+  <a class="btn gold" href="website-nang-cap.html" aria-label="Đăng ký làm web 686.000đ">⚡ Đăng Ký 686k</a>
 </div>
 <div class="quick-contact-bar">
   <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener">💬 Chat Zalo 0868.895.144</a>
-  <a class="btn gold" href="index.html#order-form">⚡ Giữ suất 686k</a>
+  <a class="btn gold" href="website-nang-cap.html">⚡ Giữ suất 686k</a>
 </div>
-<a id="backTopPill" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#027a3a;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
+<a id="backTopPill" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#103b70;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
 <script>
 document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('mobileNav').classList.toggle('open');});
 </script>

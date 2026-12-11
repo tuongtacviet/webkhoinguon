@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--green:#03a84e;--green-deep:#027a3a;--green-soft:#e3f6ea;--gold:#f2a007;--ink:#10231a;--muted:#3e5648;--bg:#f6faf7;--surface:#ffffff;--line:#d9e8dd}
+:root{--green:#1556a0;--green-deep:#103b70;--green-soft:#eaf2fc;--gold:#f59e0b;--ink:#17243a;--muted:#475569;--bg:#ffffff;--surface:#ffffff;--line:#e2e8f0}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
@@ -60,21 +60,21 @@ main{padding:34px 0 10px}
 .back-list{display:inline-block;margin-top:26px;font-weight:700;text-decoration:none}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;margin:26px 0 10px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
-.card:hover{box-shadow:0 14px 30px -18px rgba(4,80,40,.35)}
+.card:hover{box-shadow:0 14px 30px -18px rgba(21,86,160,.35)}
 .card img{width:100%;height:200px;object-fit:cover;display:block}
 .card .in{padding:18px}
 .card .d{font-size:.85rem;color:var(--muted);margin-bottom:6px}
 .card h2{font-size:1.16rem;line-height:1.4;margin:0 0 8px}
 .card p{font-size:.95rem;color:var(--muted);margin:0 0 12px}
 .card .more{font-weight:700;color:var(--green-deep)}
-footer{margin-top:44px;background:#0d2016;color:#d9ecdf;padding:36px 0 30px}
+footer{margin-top:44px;background:#17243a;color:#dbeafe;padding:36px 0 30px}
 .foot{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
 @media(max-width:760px){.foot{grid-template-columns:1fr}}
 footer .brand{color:#fff}
-footer p{font-size:.93rem;color:#b9cec0}
+footer p{font-size:.93rem;color:#cbd5e1}
 footer p a{color:#fff}
 .foot-links{display:grid;gap:2px;font-size:.94rem;align-content:start}
-.foot-links a{color:#d9ecdf;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.foot-links a{color:#dbeafe;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
 .foot-links a:hover{text-decoration:underline}
 .foot-links a.foot-top-link{display:none}
 @media(max-width:759px){.foot-links a.foot-top-link{display:inline-flex}#backTopPill{display:none}}
@@ -90,37 +90,10 @@ footer p a{color:#fff}
 </script>
 </head>
 <body id="top">
-<header class="sticky-head">
-  <div class="wrap">
-    <div class="head-in">
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Web Khởi Nguồn<small>.COM</small></span></a>
-      <nav class="topnav" aria-label="Điều hướng chính">
-        <a href="index.html#goi-bao-gom">Gói 686k gồm gì?</a>
-        <a href="index.html#mau-web">Mẫu web theo nghề</a>
-        <a href="index.html#quy-trinh">Quy trình làm thử</a>
-        <a href="website-nang-cap.html">Gói web cao cấp</a>
-        <a href="index.html#faq">Hỏi đáp</a>
-        <a href="bai-viet.html">Bài viết</a>
-        <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
-      </nav>
-      <a class="btn head-cta" href="index.html#dat-lam-web">Đặt làm web</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button>
-    </div>
-    <nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại">
-      <a href="index.html#goi-bao-gom">Gói 686k gồm gì?</a>
-      <a href="index.html#mau-web">Mẫu web theo nghề</a>
-      <a href="index.html#quy-trinh">Quy trình làm thử</a>
-      <a href="website-nang-cap.html">Gói web cao cấp</a>
-      <a href="index.html#faq">Hỏi đáp</a>
-      <a href="bai-viet.html">Bài viết</a>
-      <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
-      <a href="index.html#dat-lam-web">Đặt làm web</a>
-    </nav>
-  </div>
-</header>
+<header class="sticky-head"><div class="wrap"><div class="head-in"><a class="brand" href="index.html"><span>WEB KHỞI NGUỒN<small>Khởi đầu kinh doanh số</small></span></a><nav class="topnav" aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav><a class="btn head-cta" href="website-nang-cap.html">Đặt làm web</a><button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button></div><nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a><a href="website-nang-cap.html">Đặt làm web</a></nav></div></header>
 <main class="wrap">
 
-<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="bai-viet.html">Bài viết</a> › Website cho phòng khám nha khoa cần có gì: bảng giá rõ, đặt lịch online, khách quay lại đúng hẹn</div>
+<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="index.html#kien-thuc.html">Bài viết</a> › Website cho phòng khám nha khoa cần có gì: bảng giá rõ, đặt lịch online, khách quay lại đúng hẹn</div>
 <article class="post">
   <h1>Website cho phòng khám nha khoa cần có gì: bảng giá rõ, đặt lịch online, khách quay lại đúng hẹn</h1>
   <div class="post-date">📅 Đăng ngày 21/11/2026 — Web Khởi Nguồn</div>
@@ -156,7 +129,7 @@ footer p a{color:#fff}
 <p>Hai nhóm khách của phòng khám bạn cần web khác nhau: khách khám lẻ nhanh và khách làm dài hơi. Khách khám lẻ — lấy cao răng 30 tới 45 phút, trám răng sâu, nhổ răng khôn, tẩy trắng — cần đặt lịch trong một phút: chọn dịch vụ, chọn giờ, chọn bác sĩ, xong. Họ hay khám giờ trưa hoặc cuối tuần, tranh thủ lúc rảnh, không gọi điện trước — web cho họ đặt trong một phút là hợp. Khách làm dài hơi — niềng răng thường kéo dài 1 tới 2 năm với lịch tái khám hàng tháng, cấy ghép implant nhiều lần hẹn, bọc răng sứ làm trong nhiều buổi — thì cần xem kỹ thư viện trước và sau thật, xem đánh giá của khách đã làm đúng dịch vụ mình cần, xem bác sĩ nào chuyên loại này, rồi mới nhắn tin hỏi thêm trước khi đặt lịch khám tư vấn đầu tiên. Website tốt thì vừa cho khách khám lẻ đặt ngay trong một phút, vừa cho khách làm dài hơi xem đủ thông tin rồi mới quyết định — mà không phải bên nào cũng làm được.</p>
 <h2>Vì sao nên làm web với Web Khởi Nguồn và chi phí thực tế là bao nhiêu</h2>
 <p>Nhiều chủ phòng khám băn khoăn: "Mình chỉ có một phòng khám nhỏ, làm website có cần thiết không, chi phí có cao quá không?" Web Khởi Nguồn làm web trọn gói cho các ngành nghề như hoa tươi, thuốc tây, tiệm bánh, quán ăn, spa, mỹ phẩm, giày dép, tiệm tóc — và cả phòng khám nha khoa — theo cùng một cách: web đặt lịch nhanh, giá rõ, dùng được ngay. Trong gói, web đã bao gồm tên miền, hosting và chứng chỉ SSL, giao diện hiển thị tốt trên điện thoại và máy tính bảng, giỏ hàng và form đặt hàng, phần đặt lịch theo giờ như đã nêu trên, bàn giao trong 1 đến 3 ngày, kèm hướng dẫn sử dụng từ A đến Z và bảo hành kỹ thuật trọn đời. Ngoài ra còn có phần dùng thử trước khi mua: bạn dùng thử web trước, hài lòng mới thanh toán, không cần đặt cọc trước. Giá gói hiện tại là 686.000đ (giá gốc 2.000.000đ). Một lịch hẹn nhổ răng khôn hay niềng răng bị mất vì khách nhắn hỏi mà không được trả lời kịp thì khoản 686.000đ này đã nhỏ hơn nhiều — mà web thì dùng được lâu dài.</p>
-<p>Bạn có thể xem chi tiết bảng giá tại <a href="index.html#bang-gia">Bảng giá</a>, xem gói dịch vụ gồm những gì tại <a href="index.html#goi-bao-gom">Gói dịch vụ</a>, hoặc nếu cần thêm tính năng riêng cho phòng khám như đồng bộ với phần mềm quản lý phòng khám của bạn, hãy xem thêm tại <a href="website-nang-cap.html">Nâng cấp website</a>. Nếu cần đặt làm web, hãy đặt tại <a href="index.html#dat-lam-web">Đặt làm web</a> — đặt trước, dùng thử rồi mới thanh toán.</p>
+<p>Bạn có thể xem chi tiết bảng giá tại <a href="website-nang-cap.html">Bảng giá</a>, xem gói dịch vụ gồm những gì tại <a href="website-nang-cap.html">Gói dịch vụ</a>, hoặc nếu cần thêm tính năng riêng cho phòng khám như đồng bộ với phần mềm quản lý phòng khám của bạn, hãy xem thêm tại <a href="website-nang-cap.html">Nâng cấp website</a>. Nếu cần đặt làm web, hãy đặt tại <a href="index.html#dat-lam-web">Đặt làm web</a> — đặt trước, dùng thử rồi mới thanh toán.</p>
 <h2>Cách bạn tự kiểm tra trước khi bỏ tiền làm web</h2>
 <p>Trước khi bỏ tiền làm web cho phòng khám của mình, bạn hãy kiểm tra bốn điểm sau — nếu điểm nào cũng có câu trả lời rõ ràng thì web của bạn sẽ làm được việc ngay từ đầu. Một, <strong>đặt thử một lịch hẹn như khách</strong>: mở web trên điện thoại, chọn bác sĩ, chọn giờ, chọn dịch vụ — nếu làm được trong một phút thì phần đặt lịch đã tốt, nếu phải nhập thông tin dài dòng hay không chọn được bác sĩ mình muốn thì cần sửa. Hai, <strong>đọc thử bảng giá như một khách mới</strong>: tìm dịch vụ mình cần và xem giá của nó có hiện ngay không, có ghi rõ giá chưa gồm khám tư vấn không — khách đang đau răng không có thời gian chờ bạn nhắn lại giá. Ba, <strong>đặt thử lại như một khách tái khám</strong>: vào lại web, bấm "khám lại như lần trước" và chọn lại ngày giờ, xem có cần nhập lại toàn bộ thông tin không — nếu nhập lại từ đầu thì khách quen sẽ ngại đặt. Bốn, <strong>nhờ một người chưa từng tới phòng khám bấm thử nút gọi, Zalo và bản đồ</strong>: hỏi họ xem có tìm được địa chỉ phòng khám và giờ mở cửa không — nếu họ tìm được trong một lần chạm thì web của bạn đã làm được việc, nếu không thì cần sửa ngay.</p>
 <h2>Khách sẽ quay lại nếu đặt lịch dễ như nhắn một tin</h2>
@@ -170,7 +143,7 @@ footer p a{color:#fff}
       <a class="btn gold" href="index.html#dat-lam-web">Đặt làm web 686.000đ</a>
     </div>
   </div>
-  <a class="back-list" href="bai-viet.html">← Quay lại danh sách bài viết</a>
+  <a class="back-list" href="index.html#kien-thuc.html">← Quay lại danh sách bài viết</a>
 </article>
 
 </main>
@@ -182,13 +155,13 @@ footer p a{color:#fff}
     </div>
     <nav class="foot-links" aria-label="Liên kết chân trang">
       <a href="#top" class="foot-top-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆ Lên đầu trang</a>
-      <a href="index.html#goi-bao-gom">Gói bao gồm</a>
-      <a href="index.html#ai-can-web">Ai cần website?</a>
-      <a href="index.html#bang-gia">Bảng giá</a>
+      <a href="website-nang-cap.html">Gói bao gồm</a>
+      <a href="index.html#dich-vu.html">Ai cần website?</a>
+      <a href="website-nang-cap.html">Bảng giá</a>
       <a href="mau-web.html">Mẫu web</a>
       <a href="index.html#dat-lam-web">Đặt làm web</a>
-      <a href="gioi-thieu.html">Giới thiệu</a>
-      <a href="bai-viet.html">Bài viết</a>
+      <a href="index.html#gioi-thieu.html">Giới thiệu</a>
+      <a href="index.html#kien-thuc.html">Bài viết</a>
       <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
       <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a>
       <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>
@@ -203,7 +176,7 @@ footer p a{color:#fff}
   <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener">💬 Chat Zalo 0868.895.144</a>
   <a class="btn gold" href="index.html#dat-lam-web">⚡ Giữ suất 686k</a>
 </div>
-<a id="backTopPill" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#027a3a;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
+<a id="backTopPill" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#103b70;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
 <script>
 document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('mobileNav').classList.toggle('open');});
 </script>
