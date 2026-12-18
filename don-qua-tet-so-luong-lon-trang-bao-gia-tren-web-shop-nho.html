@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Đơn quà Tết lớn: trang báo giá trên web | Web Khởi Nguồn</title>
+<meta name="description" content="Trang báo giá quà Tết số lượng lớn trên web giúp shop nhỏ nhận đủ số lượng, ngân sách, ngày giao và yêu cầu in logo trong một lần, bớt hỏi qua lại.">
+<link rel="canonical" href="https://webkhoinguon.com/don-qua-tet-so-luong-lon-trang-bao-gia-tren-web-shop-nho.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Đơn quà Tết lớn: trang báo giá trên web | Web Khởi Nguồn">
+<meta property="og:description" content="Trang báo giá quà Tết số lượng lớn trên web giúp shop nhỏ nhận đủ số lượng, ngân sách, ngày giao và yêu cầu in logo trong một lần, bớt hỏi qua lại.">
+<meta property="og:url" content="https://webkhoinguon.com/don-qua-tet-so-luong-lon-trang-bao-gia-tren-web-shop-nho.html">
+<meta property="og:image" content="https://webkhoinguon.com/don-qua-tet-so-luong-lon-chu-shop-xep-hop-qua.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1556a0;--green-deep:#103b70;--green-soft:#eaf2fc;--gold:#f59e0b;--ink:#17243a;--muted:#475569;--bg:#ffffff;--surface:#ffffff;--line:#e2e8f0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--green-deep)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sticky-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;gap:14px;padding:8px 0;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.06rem}
+.brand-mark{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--green);color:#fff;align-items:center;justify-content:center}
+.topnav{display:flex;gap:13px;margin-left:auto;flex-wrap:nowrap}
+.topnav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.86rem;display:inline-flex;align-items:center;min-height:40px;white-space:nowrap}
+.topnav a:hover{color:var(--green-deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;min-height:48px;border:0;cursor:pointer}
+.btn:hover{background:var(--green-deep)}
+.btn.gold{background:var(--gold);color:#231a00}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;font-size:1.15rem}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:8px 0 14px}
+.mobile-nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;color:var(--ink);font-weight:600;padding:0 4px}
+.mobile-nav.open{display:block}
+@media(max-width:980px){.topnav{display:none}.nav-toggle{display:inline-flex;align-items:center;justify-content:center}}
+main{padding:34px 0 10px}
+.crumb{font-size:.9rem;color:var(--muted);margin-bottom:14px}
+.crumb a{text-decoration:none}
+.page-head h1{font-size:2rem;line-height:1.25;margin:0 0 10px}
+.page-head p{color:var(--muted);max-width:720px;margin:0}
+.post{max-width:780px;margin:0 auto}
+.post h1{font-size:2.05rem;line-height:1.28;margin:6px 0 10px}
+.post-date{color:var(--muted);font-size:.93rem;margin-bottom:18px}
+.cover{width:100%;height:auto;border-radius:16px;display:block}
+.cover-cap{font-size:.86rem;color:var(--muted);text-align:center;margin:8px 0 22px}
+.post-body p{margin:0 0 16px;font-size:1.04rem;line-height:1.8}
+.post-body h2{font-size:1.45rem;line-height:1.35;color:var(--green-deep);margin:34px 0 14px}
+.post-body h3{font-size:1.18rem;line-height:1.4;margin:26px 0 10px}
+.post-body a{font-weight:600}
+.demo-link{display:block;background:var(--green-soft);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px;text-decoration:none;font-weight:700}
+.cta-box{background:var(--green-soft);border:1px solid var(--line);border-radius:16px;padding:22px;margin:30px 0 8px;text-align:center}
+.cta-box h2{margin:0 0 8px;font-size:1.3rem;color:var(--green-deep)}
+.cta-box p{margin:0 0 16px;color:var(--ink)}
+.cta-box .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.back-list{display:inline-block;margin-top:26px;font-weight:700;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;margin:26px 0 10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.card:hover{box-shadow:0 14px 30px -18px rgba(21,86,160,.35)}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card .in{padding:18px}
+.card .d{font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.card h2{font-size:1.16rem;line-height:1.4;margin:0 0 8px}
+.card p{font-size:.95rem;color:var(--muted);margin:0 0 12px}
+.card .more{font-weight:700;color:var(--green-deep)}
+footer{margin-top:44px;background:#17243a;color:#dbeafe;padding:36px 0 30px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+@media(max-width:760px){.foot{grid-template-columns:1fr}}
+footer .brand{color:#fff}
+footer p{font-size:.93rem;color:#cbd5e1}
+footer p a{color:#fff}
+.foot-links{display:grid;gap:2px;font-size:.94rem;align-content:start}
+.foot-links a{color:#dbeafe;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.foot-links a:hover{text-decoration:underline}
+.foot-links a.foot-top-link{display:none}
+@media(max-width:759px){.foot-links a.foot-top-link{display:inline-flex}#backTopPill{display:none}}
+.sticky-cta{display:none}
+@media(max-width:759px){.sticky-cta{display:flex;gap:10px;position:fixed;left:10px;right:10px;bottom:10px;z-index:9998}}
+.sticky-cta .btn{flex:1;padding:12px 8px;font-size:.92rem}
+.sc-zalo{background:#0068ff}
+.quick-contact-bar{position:fixed;right:18px;bottom:18px;z-index:9998;display:flex;flex-direction:column;gap:10px}
+@media(max-width:759px){.quick-contact-bar{display:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Bảng size và màu trên web: giảm hỏi size, giảm đổi trả","image":"https://webkhoinguon.com/don-qua-tet-so-luong-lon-chu-shop-xep-hop-qua.jpg","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Organization","name":"Web Khởi Nguồn","url":"https://webkhoinguon.com"},"publisher":{"@type":"Organization","name":"Web Khởi Nguồn","url":"https://webkhoinguon.com"},"mainEntityOfPage":"https://webkhoinguon.com/don-qua-tet-so-luong-lon-trang-bao-gia-tren-web-shop-nho.html"}
+</script>
+</head>
+<body id="top">
+<header class="sticky-head"><div class="wrap"><div class="head-in"><a class="brand" href="index.html"><span>WEB KHỞI NGUỒN</span></a><nav class="topnav" aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav><button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button></div><nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav></div></header>
+<main class="wrap">
+<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="index.html#kien-thuc.html">Bài viết</a> › Đơn quà Tết số lượng lớn: trang báo giá trên web cho shop nhỏ</div>
+<article class="post">
+  <h1>Đơn quà Tết số lượng lớn: trang báo giá trên web cho shop nhỏ</h1>
+  <div class="post-date">📅 Đăng ngày 15/12/2026 — Web Khởi Nguồn</div>
+  <img class="cover" src="don-qua-tet-so-luong-lon-chu-shop-xep-hop-qua.jpg" alt="Chủ shop nhỏ người Việt Nam xếp các chồng hộp quà Tết đỏ và vàng trơn trên bàn trong cửa hàng">
+  <p class="cover-cap">Ảnh minh họa: chuẩn bị hộp quà Tết số lượng lớn tại shop nhỏ, việc báo giá cho khách doanh nghiệp cần một trang riêng rõ ràng.</p>
+  <div class="post-body">
+
+<p>Một chị phụ trách hành chính nhắn cho shop của bạn lúc mười giờ sáng: bên em cần khoảng 120 hộp quà Tết tặng nhân viên, ngân sách quanh 350.000đ một hộp, giao trước ngày 20 tháng Chạp, có in logo công ty lên hộp được không. Bạn trả lời được không, gửi vài mẫu, rồi bắt đầu hỏi ngược lại từng ý một: 120 hộp là chốt cứng hay còn tăng giảm, giao một địa chỉ hay chia ba chi nhánh, logo in một màu hay in màu, thiệp chúc Tết có cần in tên từng người không, hóa đơn xuất theo công ty hay cá nhân. Mỗi câu hỏi cách nhau vài chục phút vì chị ấy còn họp, còn chờ sếp duyệt ngân sách. Tới chiều, cuộc trò chuyện đã dài hai màn hình mà bạn vẫn chưa đủ thông tin để báo một con số chắc chắn, trong khi một shop khác đã gửi xong file báo giá từ trưa.</p>
+
+<p>Đơn quà Tết số lượng lớn khác hẳn đơn lẻ một hai hộp. Khách mua lẻ quyết định bằng cảm xúc trong vài phút, còn khách đặt cho cả công ty quyết định bằng một bảng so sánh: họ phải trình sếp, phải giải trình ngân sách, phải chắc chắn hàng giao đúng ngày vì trễ một ngày là lỡ buổi phát quà cuối năm. Mình viết bài này về một trang báo giá quà Tết riêng trên web của shop, nơi khách doanh nghiệp tự xem được các mức hộp, điều kiện số lượng, thời gian cần đặt trước và gửi đủ thông tin trong một lần, để bạn báo giá một lần là đủ dữ kiện, thay vì hỏi qua lại cả ngày rồi vẫn thiếu một ý quan trọng.</p>
+
+<h2>Gốc rễ: báo giá chậm không phải vì bạn tính chậm, mà vì thông tin đến từng mảnh</h2>
+
+<p>Giá của một đơn quà Tết số lượng lớn không nằm ở giá một hộp nhân với số lượng. Nó nằm ở ít nhất sáu biến số chồng lên nhau: số lượng quyết định bậc chiết khấu và giá hộp đựng, ngân sách mỗi hộp quyết định ruột quà bên trong, in logo hay không quyết định thêm chi phí khuôn in và số ngày sản xuất, thiệp cá nhân hóa quyết định công đoạn in tên và kiểm soát lỗi, địa điểm giao quyết định phí vận chuyển, và ngày giao quyết định bạn có phải trả thêm tiền nhập hàng gấp hay không. Thiếu một biến số, con số bạn báo chỉ là con số tạm, mà khách doanh nghiệp thì không trình được con số tạm lên sếp.</p>
+
+<p>Vấn đề là sáu biến số đó thường đến qua tin nhắn rời rạc, lẫn với tin của khách lẻ, và biến mất trong lịch sử chat sau vài ngày. Tệ hơn, khách còn so sánh bạn với shop khác bằng tốc độ và độ rõ ràng của bản báo giá đầu tiên: shop nào gửi được bảng giá có đủ bậc số lượng, điều kiện cọc, ngày giao cam kết và ảnh hộp thật, shop đó trông như đã làm đơn doanh nghiệp nhiều lần, dù thực tế hai shop cùng quy mô. Trang báo giá trên web giải quyết đúng điểm này: nó gom sáu biến số thành một biểu mẫu và một bảng thông tin cố định, khách điền một lần, bạn nhận một bộ hồ sơ đầy đủ, và đường link trang đó gửi lại được cho sếp của khách xem cùng, điều mà một đoạn chat dài không làm được.</p>
+
+<h2>7 thứ một trang báo giá quà Tết số lượng lớn cần có</h2>
+
+<h3>1. Các mức hộp theo ngân sách, ghi rõ ruột quà từng mức</h3>
+<p>Khách doanh nghiệp gần như luôn bắt đầu từ ngân sách mỗi hộp, vì ngân sách đã được duyệt trước khi họ đi tìm shop. Trang báo giá nên chia sẵn ba đến bốn mức, ví dụ quanh 250.000đ, 350.000đ, 500.000đ và 800.000đ một hộp, mỗi mức ghi rõ gồm những món gì, khối lượng từng món, hộp đựng loại nào và ảnh chụp thật của đúng mức đó. Ghi rõ ruột quà quan trọng hơn ghi tên gọi hoa mỹ, vì người trình duyệt cần biết trong hộp có gì để giải trình, và bạn cũng tránh được cảnh khách tưởng mức 350.000đ có món mà thực ra chỉ có ở mức 500.000đ. Đây là số minh họa, bạn thay bằng mức giá và ruột quà thật của shop mình.</p>
+
+<h3>2. Bảng bậc số lượng và điều kiện áp dụng</h3>
+<p>Chiết khấu theo số lượng là câu hỏi chắc chắn sẽ tới, nên hãy trả lời trước ngay trên trang: từ bao nhiêu hộp thì được mức giá nào, ví dụ 30 hộp, 50 hộp, 100 hộp, 200 hộp là các mốc thường gặp để bạn cân nhắc theo biên lợi nhuận của mình. Kèm theo là điều kiện đi cùng từng bậc: giá bậc cao có gồm in logo không, có gồm thiệp không, giao một địa chỉ hay nhiều địa chỉ. Một bảng bậc rõ ràng giúp khách tự thấy nếu tăng từ 90 lên 100 hộp thì giá mỗi hộp thay đổi ra sao, và họ tự quyết định tăng số lượng thay vì mặc cả từng đồng với bạn.</p>
+
+<img class="cover" src="don-qua-tet-so-luong-lon-khach-doanh-nghiep-chon-hop.jpg" alt="Khách doanh nghiệp người Việt Nam cầm hộp quà Tết đỏ trơn xem mẫu tại quầy shop nhỏ, chủ shop giới thiệu các mẫu hộp trên kệ">
+<p class="cover-cap">Ảnh minh họa: khách doanh nghiệp chọn mẫu hộp trực tiếp, nhưng bản báo giá họ trình sếp cần nằm trên một trang web gửi link được.</p>
+
+<h3>3. Thời gian đặt trước tối thiểu cho từng loại yêu cầu</h3>
+<p>Đây là thông tin cứu bạn khỏi những đơn không thể làm nổi. Hộp có sẵn, không in logo, có thể cần đặt trước vài ngày; in logo lên hộp cần thêm thời gian làm khuôn và in, thường tính bằng tuần; thiệp in tên từng người cần thêm khâu soát danh sách. Hãy ghi thành mốc cụ thể theo năng lực thật của shop, ví dụ đơn in logo chốt trước ngày nào, đơn không in chốt trước ngày nào, và sau mốc đó shop chỉ nhận hộp có sẵn. Ghi mốc ngày rõ ràng ngay từ giữa tháng 12 giúp khách tự tính ngược lịch trình duyệt của họ, thay vì sát Tết mới nhắn hỏi và bạn phải từ chối một đơn lớn. Cách tính ngược từ ngày dừng nhận đơn đã có trong bài <a href="ban-tet-tinh-lui-tu-ngay-dung-nhan-don-shop-nho.html">bán Tết tính lùi từ ngày dừng nhận đơn</a>, bạn áp cùng logic đó cho mốc chốt đơn doanh nghiệp.</p>
+
+<h3>4. Biểu mẫu gửi yêu cầu báo giá đủ sáu biến số</h3>
+<p>Biểu mẫu là trái tim của trang này, và nó chỉ cần đúng các ô quyết định giá: số lượng dự kiến, ngân sách mỗi hộp, ngày cần giao, địa chỉ hoặc số điểm giao, có in logo không, có thiệp cá nhân hóa không, thông tin xuất hóa đơn, và số điện thoại hoặc Zalo để bạn gửi lại báo giá. Mỗi ô nên có sẵn lựa chọn để khách chạm chọn thay vì gõ dài, vì người phụ trách hành chính thường điền trên điện thoại giữa hai cuộc họp. Khi biểu mẫu đủ sáu biến số, bạn tính báo giá một lần và gửi lại trong vài giờ, thay vì hỏi thêm bốn vòng tin nhắn. Nếu web của bạn chưa có biểu mẫu, một nút nhắn Zalo kèm mẫu tin nhắn soạn sẵn gồm đủ các ý trên cũng là bước đầu dùng được.</p>
+
+<h3>5. Quy trình cọc, duyệt mẫu và thanh toán viết thành từng bước</h3>
+<p>Khách doanh nghiệp sợ nhất hai thứ: đặt cọc xong hàng không đúng mẫu, và giao trễ ngày phát quà. Trang báo giá nên viết quy trình thành bốn bước nhìn thấy được: gửi yêu cầu, nhận báo giá và ảnh mẫu, duyệt mẫu thật hoặc ảnh hộp hoàn thiện rồi đặt cọc theo tỷ lệ shop quy định, sản xuất và giao đúng ngày đã chốt kèm thanh toán phần còn lại. Ghi rõ tỷ lệ cọc, thời điểm thanh toán và điều kiện hủy hoặc đổi số lượng sau khi đã in logo, vì hộp đã in logo công ty khách thì không bán lại cho ai được, điều này khách hiểu và chấp nhận nếu được nói trước, còn nói sau khi xảy ra tranh cãi thì thành mâu thuẫn.</p>
+
+<h3>6. Ảnh hộp thật, ảnh đóng gói và năng lực giao hàng</h3>
+<p>Một đơn 200 hộp khiến khách lo shop nhỏ có làm nổi không. Ảnh chụp thật các chồng hộp đã đóng gói, khu vực đóng hàng và thùng carton sẵn sàng vận chuyển trả lời câu lo đó tốt hơn mọi câu chữ quảng cáo. Kèm theo là thông tin vận hành cụ thể: một thùng đóng được bao nhiêu hộp, giao nội thành bằng phương tiện gì, tỉnh khác gửi qua đơn vị nào và cần thêm mấy ngày. Nếu shop từng giao đơn số lượng lớn, ghi quy mô đơn lớn nhất đã giao và thời gian hoàn thành, chỉ ghi số thật của mình, không mượn số của ai.</p>
+
+<img class="cover" src="don-qua-tet-so-luong-lon-dong-goi-giao-hang.jpg" alt="Hai nhân viên shop nhỏ người Việt Nam đóng gói nhiều hộp quà Tết đỏ và vàng trơn vào thùng carton trong kho">
+<p class="cover-cap">Ảnh minh họa: ảnh đóng gói thật cho thấy năng lực xử lý đơn số lượng lớn, điều khách doanh nghiệp luôn muốn kiểm chứng.</p>
+
+<h3>7. Câu hỏi thường gặp của khách doanh nghiệp</h3>
+<p>Cuối trang đặt năm đến bảy câu hỏi mà khách công ty hỏi nhiều nhất: có xuất hóa đơn không, in logo tối thiểu bao nhiêu hộp, đổi ruột quà trong cùng mức giá được không, giao nhiều chi nhánh tính phí thế nào, đặt thêm hộp sau khi đã chốt có được giá bậc cũ không. Mỗi câu trả lời hai đến ba câu, ngắn và dứt khoát. Mục này vừa giảm tin nhắn lặp lại, vừa là phần khách gửi kèm cho sếp xem khi trình duyệt, vì nó trả lời sẵn những câu sếp sẽ hỏi.</p>
+
+<h2>Hai nhóm khách đặt quà Tết, hai cách đọc trang báo giá</h2>
+
+<p>Nhóm thứ nhất là nhân viên hành chính hoặc nhân sự được giao việc tìm quà: họ không quyết định cuối cùng, họ cần một trang gửi link cho sếp và kế toán xem cùng, có bảng giá, điều kiện cọc và ngày giao rõ ràng để việc trình duyệt không bị trả lại hỏi thêm. Với nhóm này, độ rõ ràng và khả năng gửi lại đường link quan trọng hơn giá rẻ hơn vài nghìn đồng mỗi hộp. Nhóm thứ hai là chủ doanh nghiệp nhỏ tự quyết: họ đọc nhanh, quan tâm cảm giác hộp quà có xứng với người nhận không và shop có giao đúng hẹn không, nên ảnh hộp thật và quy trình bốn bước là phần họ dừng lại lâu nhất. Một trang báo giá tốt phục vụ cả hai: bảng số liệu cho người trình duyệt, ảnh thật và quy trình cho người quyết định.</p>
+
+<h2>Web 686.000đ thì làm được trang báo giá tới đâu, và không làm được gì</h2>
+
+<p>Nhiều chủ shop nghe giá làm web rẻ là nghi ngờ, nghi ngờ đó có lý nếu không hiểu cơ chế. Gói web 686.000đ của Web Khởi Nguồn rẻ được vì quy trình đã đóng gói sẵn: mẫu giao diện theo ngành đã dựng trước, cấu trúc trang sản phẩm, trang báo giá, biểu mẫu và nút liên hệ dùng lại được cho nhiều shop, nên chi phí không nằm ở việc vẽ lại từ đầu cho từng khách mà nằm ở việc thay nội dung, ảnh và thông tin của shop bạn vào khung đã kiểm chứng. Bạn xem trước các mẫu trong <a href="mau-web.html">thư viện mẫu web</a> và chi tiết gói ở trang <a href="bai-chi-phi.html">bảng giá</a> trước khi quyết định, ưng mẫu nào làm mẫu đó.</p>
+
+<p>Nói thẳng phần web không làm được: trang báo giá không tự sinh ra khách doanh nghiệp, không hứa hẹn vị trí trên Google và không thay bạn đàm phán. Nó làm một việc cụ thể là khi khách đã tìm thấy shop qua giới thiệu, mạng xã hội hay tìm kiếm, họ có một nơi xem đủ thông tin và gửi yêu cầu đầy đủ trong một lần, và bạn có một đường link chuyên nghiệp để gửi kèm mỗi lần chào đơn số lượng lớn. Nếu shop của bạn bán bánh kẹo, đặc sản hay trái cây đóng hộp, trang báo giá quà Tết gắn thêm vào web sẵn có cũng cùng logic với trang sản phẩm trong bài <a href="website-cho-tiem-banh-can-co-gi.html">website cho tiệm bánh cần có gì</a>: thông tin rõ ràng đặt đúng chỗ khách đang cân nhắc.</p>
+
+<h2>Cách tự kiểm tra trang báo giá trong mười phút</h2>
+
+<p>Đóng vai một nhân viên hành chính lạ, mở trang báo giá trên điện thoại bằng mạng di động và tự trả lời sáu câu: ngân sách 350.000đ một hộp thì hộp gồm những gì, đặt 100 hộp giá mỗi hộp bao nhiêu, in logo cần chốt trước ngày nào, đặt cọc bao nhiêu phần trăm, giao ba chi nhánh tính phí thế nào, và gửi yêu cầu báo giá mất mấy thao tác. Câu nào bạn phải nhắn hỏi mới biết, câu đó đang thiếu trên trang. Sau đó đo bằng số thật trong mùa Tết này: số yêu cầu báo giá gửi qua biểu mẫu, tỷ lệ yêu cầu đủ thông tin ngay lần đầu, và thời gian từ lúc nhận yêu cầu tới lúc bạn gửi lại bản báo giá. Ba con số đó cho bạn biết trang báo giá có đang rút ngắn vòng hỏi đáp hay không, bằng dữ liệu của chính shop bạn.</p>
+
+<h2>Kết lại</h2>
+
+<p>Quay lại chị hành chính nhắn lúc mười giờ sáng với đơn 120 hộp. Nếu shop của bạn có một trang báo giá quà Tết số lượng lớn, cuộc trò chuyện đó bắt đầu bằng một đường link: chị ấy xem các mức hộp, thấy bảng bậc số lượng, biết mốc chốt đơn in logo, điền biểu mẫu đủ sáu biến số trong vài phút và gửi link cho sếp duyệt cùng. Bạn nhận một bộ thông tin đầy đủ, báo giá một lần, và dành thời gian còn lại cho việc chuẩn bị hàng thay vì hỏi qua lại từng ý. Mùa quà Tết chỉ có vài tuần, đơn doanh nghiệp đến sớm và quyết định bằng sự rõ ràng, nên trang báo giá dựng xong từ giữa tháng 12 là thứ dùng được ngay trong mùa này và giữ lại cho mọi mùa sau.</p>
+
+  </div>
+  <div class="cta-box">
+    <h2>Muốn shop có trang báo giá quà Tết số lượng lớn rõ ràng?</h2>
+    <p>Xem trước các mẫu demo theo ngành nghề, ưng mẫu nào làm mẫu đó — trọn gói 686.000đ, xem mẫu trước khi quyết định.</p>
+    <div class="row">
+      <a class="btn" href="mau-web.html">Xem thư viện mẫu web</a>
+      <a class="btn gold" href="website-nang-cap.html">Đặt làm web 686.000đ</a>
+    </div>
+  </div>
+  <a class="back-list" href="index.html#kien-thuc.html">← Quay lại danh sách bài viết</a>
+</article>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Web Khởi Nguồn</span></a>
+      <p>Dịch vụ làm website - Landingpage trọn gói 686.000đ cho cửa hàng, dịch vụ và doanh nghiệp nhỏ tại Việt Nam. Trang web chính thức: <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a> — thuộc hệ sinh thái tăng tương tác mạng xã hội tại <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>.</p>
+    </div>
+    <nav class="foot-links" aria-label="Liên kết chân trang">
+      <a href="don-qua-tet-so-luong-lon-trang-bao-gia-tren-web-shop-nho.html" class="foot-top-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆ Lên đầu trang</a>
+      <a href="website-nang-cap.html">Gói bao gồm</a>
+      <a href="index.html#gioi-thieu.html">Ai cần website?</a>
+      <a href="bai-chi-phi.html">Bảng giá</a>
+      <a href="mau-web.html">Mẫu web</a>
+      <a href="website-nang-cap.html">Đặt làm web</a>
+      <a href="index.html#gioi-thieu.html">Giới thiệu</a>
+      <a href="index.html#kien-thuc.html">Bài viết</a>
+      <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
+      <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a>
+      <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>
+    </nav>
+  </div>
+</footer>
+<div class="sticky-cta">
+  <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener" aria-label="Chat Zalo tư vấn">💬 Chat Zalo Tư Vấn</a>
+  <a class="btn gold" href="website-nang-cap.html" aria-label="Đăng ký làm web 686.000đ">⚡ Đăng Ký 686k</a>
+</div>
+<div class="quick-contact-bar">
+  <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener">💬 Chat Zalo 0868.895.144</a>
+  <a class="btn gold" href="website-nang-cap.html">⚡ Giữ suất 686k</a>
+</div>
+<a id="backTopPill" href="don-qua-tet-so-luong-lon-trang-bao-gia-tren-web-shop-nho.html" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#103b70;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
+<script>
+document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('mobileNav').classList.toggle('open');});
+</script>
+</body>
+</html>

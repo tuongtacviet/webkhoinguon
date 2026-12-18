@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tồn kho trên web: giảm hỏi còn hàng không | Web Khởi Nguồn</title>
+<meta name="description" content="Hiển thị tồn kho còn hay hết trên web giúp khách shop nhỏ tự quyết định mua, shop bớt trả lời lặp lại câu còn hàng không trong mùa Tết.">
+<link rel="canonical" href="https://webkhoinguon.com/hien-thi-ton-kho-tren-web-giam-hoi-con-hang-khong-shop-nho.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tồn kho trên web: giảm hỏi còn hàng không | Web Khởi Nguồn">
+<meta property="og:description" content="Hiển thị tồn kho còn hay hết trên web giúp khách shop nhỏ tự quyết định mua, shop bớt trả lời lặp lại câu còn hàng không trong mùa Tết.">
+<meta property="og:url" content="https://webkhoinguon.com/hien-thi-ton-kho-tren-web-giam-hoi-con-hang-khong-shop-nho.html">
+<meta property="og:image" content="https://webkhoinguon.com/ton-kho-chu-shop-kiem-hang-cung-may-tinh-bang.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1556a0;--green-deep:#103b70;--green-soft:#eaf2fc;--gold:#f59e0b;--ink:#17243a;--muted:#475569;--bg:#ffffff;--surface:#ffffff;--line:#e2e8f0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--green-deep)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sticky-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;gap:14px;padding:8px 0;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.06rem}
+.brand-mark{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--green);color:#fff;align-items:center;justify-content:center}
+.topnav{display:flex;gap:13px;margin-left:auto;flex-wrap:nowrap}
+.topnav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.86rem;display:inline-flex;align-items:center;min-height:40px;white-space:nowrap}
+.topnav a:hover{color:var(--green-deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;min-height:48px;border:0;cursor:pointer}
+.btn:hover{background:var(--green-deep)}
+.btn.gold{background:var(--gold);color:#231a00}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;font-size:1.15rem}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:8px 0 14px}
+.mobile-nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;color:var(--ink);font-weight:600;padding:0 4px}
+.mobile-nav.open{display:block}
+@media(max-width:980px){.topnav{display:none}.nav-toggle{display:inline-flex;align-items:center;justify-content:center}}
+main{padding:34px 0 10px}
+.crumb{font-size:.9rem;color:var(--muted);margin-bottom:14px}
+.crumb a{text-decoration:none}
+.page-head h1{font-size:2rem;line-height:1.25;margin:0 0 10px}
+.page-head p{color:var(--muted);max-width:720px;margin:0}
+.post{max-width:780px;margin:0 auto}
+.post h1{font-size:2.05rem;line-height:1.28;margin:6px 0 10px}
+.post-date{color:var(--muted);font-size:.93rem;margin-bottom:18px}
+.cover{width:100%;height:auto;border-radius:16px;display:block}
+.cover-cap{font-size:.86rem;color:var(--muted);text-align:center;margin:8px 0 22px}
+.post-body p{margin:0 0 16px;font-size:1.04rem;line-height:1.8}
+.post-body h2{font-size:1.45rem;line-height:1.35;color:var(--green-deep);margin:34px 0 14px}
+.post-body h3{font-size:1.18rem;line-height:1.4;margin:26px 0 10px}
+.post-body a{font-weight:600}
+.demo-link{display:block;background:var(--green-soft);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px;text-decoration:none;font-weight:700}
+.cta-box{background:var(--green-soft);border:1px solid var(--line);border-radius:16px;padding:22px;margin:30px 0 8px;text-align:center}
+.cta-box h2{margin:0 0 8px;font-size:1.3rem;color:var(--green-deep)}
+.cta-box p{margin:0 0 16px;color:var(--ink)}
+.cta-box .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.back-list{display:inline-block;margin-top:26px;font-weight:700;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;margin:26px 0 10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.card:hover{box-shadow:0 14px 30px -18px rgba(21,86,160,.35)}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card .in{padding:18px}
+.card .d{font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.card h2{font-size:1.16rem;line-height:1.4;margin:0 0 8px}
+.card p{font-size:.95rem;color:var(--muted);margin:0 0 12px}
+.card .more{font-weight:700;color:var(--green-deep)}
+footer{margin-top:44px;background:#17243a;color:#dbeafe;padding:36px 0 30px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+@media(max-width:760px){.foot{grid-template-columns:1fr}}
+footer .brand{color:#fff}
+footer p{font-size:.93rem;color:#cbd5e1}
+footer p a{color:#fff}
+.foot-links{display:grid;gap:2px;font-size:.94rem;align-content:start}
+.foot-links a{color:#dbeafe;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.foot-links a:hover{text-decoration:underline}
+.foot-links a.foot-top-link{display:none}
+@media(max-width:759px){.foot-links a.foot-top-link{display:inline-flex}#backTopPill{display:none}}
+.sticky-cta{display:none}
+@media(max-width:759px){.sticky-cta{display:flex;gap:10px;position:fixed;left:10px;right:10px;bottom:10px;z-index:9998}}
+.sticky-cta .btn{flex:1;padding:12px 8px;font-size:.92rem}
+.sc-zalo{background:#0068ff}
+.quick-contact-bar{position:fixed;right:18px;bottom:18px;z-index:9998;display:flex;flex-direction:column;gap:10px}
+@media(max-width:759px){.quick-contact-bar{display:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Bảng size và màu trên web: giảm hỏi size, giảm đổi trả","image":"https://webkhoinguon.com/ton-kho-chu-shop-kiem-hang-cung-may-tinh-bang.jpg","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Organization","name":"Web Khởi Nguồn","url":"https://webkhoinguon.com"},"publisher":{"@type":"Organization","name":"Web Khởi Nguồn","url":"https://webkhoinguon.com"},"mainEntityOfPage":"https://webkhoinguon.com/hien-thi-ton-kho-tren-web-giam-hoi-con-hang-khong-shop-nho.html"}
+</script>
+</head>
+<body id="top">
+<header class="sticky-head"><div class="wrap"><div class="head-in"><a class="brand" href="index.html"><span>WEB KHỞI NGUỒN</span></a><nav class="topnav" aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav><button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button></div><nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav></div></header>
+<main class="wrap">
+<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="index.html#kien-thuc.html">Bài viết</a> › Hiển thị tồn kho trên web: giảm hỏi còn hàng không</div>
+<article class="post">
+  <h1>Hiển thị tồn kho trên web: giảm hỏi còn hàng không</h1>
+  <div class="post-date">📅 Đăng ngày 17/12/2026 — Web Khởi Nguồn</div>
+  <img class="cover" src="ton-kho-chu-shop-kiem-hang-cung-may-tinh-bang.jpg" alt="Chủ shop nhỏ người Việt Nam kiểm hàng trên kệ cùng máy tính bảng màn hình trống">
+  <p class="cover-cap">Ảnh minh họa: chủ shop kiểm tồn kho thật, trạng thái còn hay hết trên web giúp giảm tin nhắn hỏi còn hàng không.</p>
+  <div class="post-body">
+
+<p>Bạn đăng một bài giới thiệu mẫu áo mới lúc tám giờ tối, nửa tiếng sau hộp thư đã có hơn hai mươi tin nhắn và gần một nửa trong số đó chỉ hỏi đúng một câu: mẫu này còn hàng không shop, còn size M màu be không. Bạn mở sổ, lục lại chồng hàng trong kho nhỏ sau nhà, kiểm từng size rồi trả lời từng người. Trong lúc bạn đang kiểm, ba khách khác nhắn thêm, hai khách đầu đã lặng im vì chờ quá lâu, và một khách chốt xong mới phát hiện size họ chọn vừa hết ở đơn trước đó mười phút. Mùa cận Tết, hàng về từng đợt nhỏ, mẫu bán chạy hết trong vài ngày, câu hỏi còn hàng không trở thành việc ngốn thời gian nhất của shop nhỏ, trong khi câu trả lời thật ra chỉ là một trạng thái: còn, sắp hết, hay đã hết.</p>
+
+<p>Vấn đề không nằm ở việc khách thích hỏi. Khách nhìn thấy ảnh sản phẩm đẹp, giá rõ, nhưng không nhìn thấy kho của bạn, nên họ không biết món mình thích còn mua được hay không, và nhắn hỏi là cách duy nhất để chắc chắn trước khi chuyển tiền. Mình viết bài này về cách hiển thị tồn kho ngay trên trang sản phẩm của web shop: mỗi mẫu, mỗi size, mỗi màu đều có trạng thái còn hàng rõ ràng, khách tự nhìn thấy và tự quyết định, còn bạn chỉ trả lời những câu hỏi thật sự cần tư vấn. Hiển thị tồn kho không làm hàng nhiều lên, nó chỉ đưa thông tin bạn đang giữ trong sổ và trong đầu ra đúng nơi khách đang đứng, vào đúng giây họ đang cân nhắc.</p>
+
+<h2>Gốc rễ: khách hỏi vì trang sản phẩm không trả lời thay bạn</h2>
+
+<p>Mỗi câu hỏi còn hàng không tiêu tốn của bạn ba việc nhỏ cộng lại: dừng việc đang làm, kiểm lại kho thật hoặc sổ ghi, rồi trả lời kèm lời mời chốt đơn. Một câu mất vài phút, ba mươi câu một ngày là mất cả buổi đóng hàng. Tệ hơn, câu hỏi dồn vào đúng giờ khách rảnh buổi tối, và tốc độ trả lời quyết định luôn việc khách còn ở lại hay lướt sang shop khác. Khách hỏi còn hàng là khách đang có ý định mua thật, chậm trả lời với nhóm này là mất đơn ngay trước mắt, không phải mất một lượt xem vô danh.</p>
+
+<p>Gốc rễ nằm ở chỗ thông tin tồn kho đang bị khóa trong tay bạn. Trên bài đăng mạng xã hội, ảnh và giá hiện rõ nhưng tình trạng hàng thì không, vì bài đăng không tự cập nhật được khi một size vừa bán hết. Khách đọc bài đăng hôm qua, hôm nay nhắn hỏi, bạn phải kiểm lại từ đầu. Một trang sản phẩm trên web giải quyết được lớp này: trạng thái tồn kho nằm ngay dưới giá, cập nhật theo từng biến thể size và màu, khách mở link lúc nào cũng thấy tình trạng mới nhất shop đã ghi. Khi trang trả lời thay bạn câu còn hay hết, hộp thư của bạn chỉ còn những câu hỏi có giá trị: tư vấn chọn size, hỏi chất liệu, hỏi giao kịp Tết không, tức là những câu dẫn tới đơn thật.</p>
+
+<h2>7 thứ phần hiển thị tồn kho cho shop nhỏ cần làm đúng</h2>
+
+<h3>1. Trạng thái theo từng biến thể, không gộp chung cả mẫu</h3>
+<p>Một mẫu áo còn hàng nói chung là thông tin chưa đủ, vì khách mua size M màu be chứ không mua cả mẫu. Trang sản phẩm nên hiện trạng thái riêng cho từng tổ hợp size và màu: size nào còn, màu nào hết, tổ hợp nào sắp hết. Cách hiện gọn nhất là ngay trên nút chọn size và nút chọn màu, biến thể hết hàng bị làm mờ và gạch chéo, khách nhìn một giây là biết mình còn lựa chọn nào. Đây cũng là phần nối tiếp tự nhiên của bài <a href="bang-size-mau-tren-web-giam-hoi-size-doi-tra-shop-thoi-trang.html">bảng size và màu trên web giảm hỏi size, đổi trả</a>: bảng size giúp khách chọn đúng, trạng thái tồn kho giúp khách biết lựa chọn đó còn mua được hay không.</p>
+
+<h3>2. Ba mức trạng thái rõ nghĩa: còn hàng, sắp hết, hết hàng</h3>
+<p>Khách không cần con số tồn kho chính xác của shop, họ cần biết mình có phải quyết định nhanh hay không. Ba mức là đủ: còn hàng, còn ít sắp hết, và đã hết. Mức sắp hết nên dùng khi số lượng thật còn rất thấp, ví dụ dưới năm chiếc cho một biến thể bán chạy, và phải là số thật shop kiểm được, không dựng khan hiếm giả. Khan hiếm giả có thể ép được vài đơn trước mắt nhưng khách quay lại lần sau thấy mẫu vẫn còn nguyên sẽ mất niềm tin, mà niềm tin là thứ shop nhỏ sống nhờ. Trạng thái trung thực, cập nhật đều, mới là phần giúp khách quyết định nhanh mà không cần nhắn hỏi.</p>
+
+<img class="cover" src="ton-kho-khach-xem-dien-thoai-tai-nha.jpg" alt="Khách hàng người Việt Nam ngồi tại nhà xem điện thoại màn hình trống, túi mua hàng trơn đặt bên cạnh">
+<p class="cover-cap">Ảnh minh họa: khách tự nhìn trạng thái còn hàng trên web tại nhà thay vì nhắn hỏi shop từng mẫu.</p>
+
+<h3>3. Hết hàng vẫn giữ trang, kèm lối đi tiếp cho khách</h3>
+<p>Mẫu đã hết không nên biến mất khỏi web, vì khách đến từ bài đăng cũ, từ link bạn bè gửi, vẫn cần một câu trả lời rõ ràng thay vì trang trống. Trang của mẫu hết hàng nên ghi rõ đã hết, dự kiến có lại hay không, và gợi ý hai ba mẫu tương tự còn hàng ngay bên dưới kèm nút nhắn shop hỏi đợt hàng mới. Cách xử lý này giữ lại khách đang có ý định mua: họ không mua được mẫu đầu tiên nhưng nhìn thấy lựa chọn thay thế còn mua được ngay, thay vì nhắn hỏi, chờ trả lời hết rồi rời đi. Với shop nhỏ nhập hàng theo đợt, trang hết hàng còn là nơi đo nhu cầu thật: mẫu nào nhiều khách bấm hỏi đợt mới là mẫu đáng nhập lại trước Tết.</p>
+
+<h3>4. Một nguồn số duy nhất, cập nhật theo nhịp cố định</h3>
+<p>Hiển thị tồn kho chỉ đáng tin khi số trên web khớp với kho thật. Shop nhỏ không cần hệ thống phức tạp, cần một nguồn số duy nhất: một bảng ghi tồn kho theo biến thể mà mọi kênh đều nhìn vào, và một nhịp cập nhật cố định, ví dụ trừ kho ngay khi chốt đơn và rà soát lại cuối ngày trước khi đóng hàng. Sai lệch nguy hiểm nhất là web báo còn nhưng kho đã hết, khách chuyển tiền xong mới biết không có hàng, lúc đó một câu xin lỗi không lấy lại được uy tín. Ngược lại web báo hết trong khi kho còn cũng làm mất đơn lặng lẽ. Nhịp cập nhật đơn giản mà đều đặn thắng một hệ thống hoành tráng nhưng bỏ quên sau một tuần.</p>
+
+<h3>5. Giữ hàng trong lúc khách đang chốt, tránh bán trùng chiếc cuối</h3>
+<p>Tình huống đau nhất của shop nhỏ là hai khách cùng chốt chiếc cuối cùng của một size trong mười phút, một người phải nhận tin hết hàng sau khi đã chuyển khoản. Trang sản phẩm nên có cơ chế giữ tạm: khi khách bấm đặt hàng hoặc nhắn chốt với đầy đủ thông tin, biến thể đó được đánh dấu đang giữ trong một khoảng thời gian ngắn, ví dụ hai mươi đến ba mươi phút chờ xác nhận chuyển khoản, hết thời gian không xác nhận thì trả lại trạng thái còn hàng. Quy ước giữ hàng cần ghi rõ ngay trên trang để khách hiểu vì sao mẫu vừa còn đã chuyển sắp hết. Cơ chế nhỏ này loại bỏ phần lớn tranh chấp chiếc cuối, vốn là nguồn tin nhắn khó xử nhất mùa cao điểm.</p>
+
+<h3>6. Đường link sản phẩm gửi kèm khi khách hỏi, thay cho câu trả lời tay</h3>
+<p>Khi khách vẫn nhắn hỏi còn hàng không, câu trả lời tốt nhất không phải một chữ còn, mà là đường link trang sản phẩm kèm một câu ngắn: mẫu này còn size M và L, bạn xem trạng thái mới nhất tại đây rồi chốt giúp mình. Khách tự nhìn thấy giá, size, màu, trạng thái và nút đặt hàng trong cùng một trang, quyết định nhanh hơn nhiều so với việc hỏi qua lại từng ý. Cách gửi link gọn này cùng logic với quy trình trong bài <a href="ban-qua-zalo-cho-shop-nho-5-buoc-chot-don.html">bán qua Zalo cho shop nhỏ trong 5 bước</a>: thông tin rõ ràng gửi đúng một lần, giảm hẳn hỏi đáp về sau, và mỗi lần gửi link cũng là một lần khách quen với web của shop.</p>
+
+<img class="cover" src="ton-kho-nhan-vien-xep-hang-len-ke.jpg" alt="Nhân viên shop nhỏ người Việt Nam xếp hộp hàng trơn lên kệ còn trống trong cửa hàng">
+<p class="cover-cap">Ảnh minh họa: kệ hàng thật trong kho là nguồn số duy nhất để trạng thái tồn kho trên web đáng tin.</p>
+
+<h3>7. Số liệu để biết hiển thị tồn kho có đang hiệu quả</h3>
+<p>Phần tồn kho trên web không phải làm xong rồi để đó. Mỗi tuần mùa cận Tết, bạn nhìn ba con số: số tin nhắn hỏi còn hàng còn nhận được, số đơn bị hủy vì hết hàng sau khi chốt, và số lượt xem các trang mẫu đã hết hàng. Tin nhắn hỏi còn hàng giảm dần trong khi đơn vẫn đều nghĩa là trang đang trả lời thay bạn tốt. Đơn hủy vì hết hàng còn xuất hiện nghĩa là nhịp cập nhật kho đang chậm hơn tốc độ bán. Lượt xem mẫu hết hàng cao bất thường nghĩa là nhu cầu mẫu đó lớn, đáng ưu tiên nhập lại hoặc làm đợt đặt trước. Đo bằng số thật của shop mình trong vài tuần là đủ biết cần sửa chỗ nào.</p>
+
+<h2>Hai nhóm khách nhìn tồn kho, hai cách quyết định khác nhau</h2>
+
+<p>Nhóm thứ nhất là khách đã quyết định mua, chỉ cần xác nhận còn hàng để chuyển tiền ngay: họ nhìn trạng thái còn hàng dưới giá là chốt, không nhắn gì thêm, và bất kỳ sự chậm trễ nào cũng làm họ nguội ý định. Với nhóm này, trạng thái rõ ràng và nút đặt hàng nằm ngay cạnh nhau là tất cả. Nhóm thứ hai là khách còn đang cân nhắc giữa vài mẫu: họ dùng trạng thái sắp hết như một tín hiệu ưu tiên, mẫu nào sắp hết họ xem kỹ trước, mẫu còn nhiều họ để dành cân nhắc sau. Trang sản phẩm phục vụ cả hai bằng cùng một dòng trạng thái trung thực: nhóm đã quyết được xác nhận tức thì, nhóm cân nhắc có thêm căn cứ để sắp xếp lựa chọn, và cả hai đều không cần mở hộp thư hỏi bạn.</p>
+
+<h2>Web 686.000đ thì làm được phần tồn kho tới đâu, và không làm được gì</h2>
+
+<p>Nhiều chủ shop nghe giá làm web rẻ là nghi ngờ, nghi ngờ đó có lý nếu không hiểu cơ chế. Gói web 686.000đ của Web Khởi Nguồn rẻ được vì quy trình đã đóng gói sẵn: mẫu giao diện theo ngành, cấu trúc trang sản phẩm có chọn size màu và trạng thái tồn kho, biểu mẫu đặt hàng và nút liên hệ dùng lại được cho nhiều shop, chi phí nằm ở việc thay sản phẩm và thông tin của shop bạn vào khung đã kiểm chứng, thay vì vẽ lại từ đầu cho từng khách. Bạn xem trước các mẫu trong <a href="mau-web.html">thư viện mẫu web</a> và chi tiết gói ở trang <a href="bai-chi-phi.html">bảng giá</a> trước khi quyết định, ưng mẫu nào làm mẫu đó.</p>
+
+<p>Nói thẳng phần web không làm được: hiển thị tồn kho không tự đếm được hàng trong kho của bạn, không hứa hẹn vị trí trên Google và không tự sinh thêm đơn. Số trên web đúng tới đâu phụ thuộc nhịp bạn cập nhật kho thật tới đó, web chỉ là nơi đưa con số ấy ra trước mặt khách. Mức độ tự động, trừ kho khi có đơn hay cập nhật tay theo lô cuối ngày, phụ thuộc cách shop đang quản lý hàng và kênh bán đang dùng; phần này cần trao đổi cụ thể theo quy trình thật của shop bạn trước khi làm, không hứa chung một mức cho mọi shop.</p>
+
+<h2>Cách tự kiểm tra phần tồn kho trong mười phút</h2>
+
+<p>Đóng vai một khách vừa thấy bài đăng của shop, mở link sản phẩm trên điện thoại và tự trả lời ba câu chỉ bằng thông tin trên trang: mẫu này còn size của mình không, màu mình thích còn không, và nếu hết thì mình làm gì tiếp. Câu nào bạn phải nhắn hỏi shop mới biết, câu đó đang thiếu trên trang. Sau đó thử chọn một biến thể đã hết xem nút đặt hàng có bị khóa rõ ràng không, và thử mở trang của một mẫu hết hàng xem có gợi ý mẫu thay thế còn hàng không. Cuối cùng, đối chiếu ngẫu nhiên năm biến thể trên web với kho thật: lệch một biến thể là nhịp cập nhật cần siết lại trước mùa cao điểm. Mười phút kiểm tra này rẻ hơn rất nhiều so với việc trả lời hàng chục tin nhắn còn hàng không mỗi tối.</p>
+
+<h2>Nhịp cập nhật kho mùa cận Tết: việc nhỏ quyết định trang có đáng tin không</h2>
+
+<p>Cận Tết là lúc tồn kho thay đổi nhanh nhất trong năm: hàng về từng đợt, mẫu bán chạy hết trong vài ngày, khách mua quà cần chắc chắn có hàng mới dám chuyển tiền. Nhịp cập nhật vì vậy cần chặt hơn ngày thường: trừ kho ngay khi đơn được xác nhận, rà soát các biến thể sắp hết vào cuối ngày, và cập nhật trạng thái trên web trước giờ khách xem nhiều nhất buổi tối. Một dòng ghi thời điểm cập nhật gần nhất trên trang sản phẩm, ví dụ cập nhật lúc mười chín giờ hôm nay, giúp khách tin trạng thái mình đang nhìn là mới, và bớt nhắn hỏi lại để kiểm chứng.</p>
+
+<p>Nhịp rà soát cuối ngày cũng là lúc shop nhìn thấy cơ hội trước khi khách hỏi. Biến thể nào sắp hết mà lượt xem đang cao thì cân nhắc nhập bổ sung hoặc mở đặt trước có cọc rõ ràng. Mẫu nào hết hẳn nhưng nhiều khách bấm hỏi đợt mới thì đưa vào danh sách nhập lại đầu tiên. Ngược lại, mẫu còn nhiều mà ít lượt xem thì cần đổi ảnh, đổi vị trí trưng bày thay vì nhập thêm. Phần hiển thị tồn kho vì vậy không chỉ trả lời khách, nó còn là bảng điều khiển nhỏ giúp shop quyết định nhập hàng bằng số liệu thật của chính mình trong những tuần bán chạy nhất năm.</p>
+
+<h2>Kết lại</h2>
+
+<p>Quay lại buổi tối bạn đăng mẫu mới và hộp thư dồn dập câu hỏi còn hàng không, còn size M màu be không. Nếu trang sản phẩm trên web hiện rõ trạng thái từng size, từng màu, phần lớn khách trong số đó tự nhìn thấy câu trả lời, người đã quyết thì chốt ngay, người còn cân nhắc thì biết mẫu nào sắp hết để xem trước. Bạn chỉ trả lời những câu hỏi tư vấn thật sự, và không còn cảnh hai khách tranh chiếc cuối cùng trong mười phút. Mùa cận Tết hàng về từng đợt, hết nhanh, chính là lúc một dòng trạng thái tồn kho trung thực trên web trả lại cho shop nhỏ thứ quý nhất: thời gian buổi tối và những đơn không bị mất vì chậm trả lời.</p>
+
+  </div>
+  <div class="cta-box">
+    <h2>Muốn trang sản phẩm hiện rõ còn hàng hay hết hàng?</h2>
+    <p>Xem trước các mẫu demo theo ngành nghề, ưng mẫu nào làm mẫu đó — trọn gói 686.000đ, xem mẫu trước khi quyết định.</p>
+    <div class="row">
+      <a class="btn" href="mau-web.html">Xem thư viện mẫu web</a>
+      <a class="btn gold" href="website-nang-cap.html">Đặt làm web 686.000đ</a>
+    </div>
+  </div>
+  <a class="back-list" href="index.html#kien-thuc.html">← Quay lại danh sách bài viết</a>
+</article>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Web Khởi Nguồn</span></a>
+      <p>Dịch vụ làm website - Landingpage trọn gói 686.000đ cho cửa hàng, dịch vụ và doanh nghiệp nhỏ tại Việt Nam. Trang web chính thức: <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a> — thuộc hệ sinh thái tăng tương tác mạng xã hội tại <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>.</p>
+    </div>
+    <nav class="foot-links" aria-label="Liên kết chân trang">
+      <a href="hien-thi-ton-kho-tren-web-giam-hoi-con-hang-khong-shop-nho.html" class="foot-top-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆ Lên đầu trang</a>
+      <a href="website-nang-cap.html">Gói bao gồm</a>
+      <a href="index.html#gioi-thieu.html">Ai cần website?</a>
+      <a href="bai-chi-phi.html">Bảng giá</a>
+      <a href="mau-web.html">Mẫu web</a>
+      <a href="website-nang-cap.html">Đặt làm web</a>
+      <a href="index.html#gioi-thieu.html">Giới thiệu</a>
+      <a href="index.html#kien-thuc.html">Bài viết</a>
+      <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
+      <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a>
+      <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>
+    </nav>
+  </div>
+</footer>
+<div class="sticky-cta">
+  <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener" aria-label="Chat Zalo tư vấn">💬 Chat Zalo Tư Vấn</a>
+  <a class="btn gold" href="website-nang-cap.html" aria-label="Đăng ký làm web 686.000đ">⚡ Đăng Ký 686k</a>
+</div>
+<div class="quick-contact-bar">
+  <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener">💬 Chat Zalo 0868.895.144</a>
+  <a class="btn gold" href="website-nang-cap.html">⚡ Giữ suất 686k</a>
+</div>
+<a id="backTopPill" href="hien-thi-ton-kho-tren-web-giam-hoi-con-hang-khong-shop-nho.html" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#103b70;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
+<script>
+document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('mobileNav').classList.toggle('open');});
+</script>
+</body>
+</html>
