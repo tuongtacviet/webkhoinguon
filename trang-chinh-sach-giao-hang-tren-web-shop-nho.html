@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trang chính sách giao hàng trên web | Web Khởi Nguồn</title>
+<meta name="description" content="Trang chính sách giao hàng trên web shop nhỏ ghi rõ phạm vi, thời gian, phí ship và kiểm hàng, giúp khách tự tính trước khi nhắn đặt.">
+<link rel="canonical" href="https://webkhoinguon.com/trang-chinh-sach-giao-hang-tren-web-shop-nho.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Trang chính sách giao hàng trên web | Web Khởi Nguồn">
+<meta property="og:description" content="Trang chính sách giao hàng trên web shop nhỏ ghi rõ phạm vi, thời gian, phí ship và kiểm hàng, giúp khách tự tính trước khi nhắn đặt.">
+<meta property="og:url" content="https://webkhoinguon.com/trang-chinh-sach-giao-hang-tren-web-shop-nho.html">
+<meta property="og:image" content="https://webkhoinguon.com/chinh-sach-giao-hang-chu-shop-dong-goi-don.jpg">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1556a0;--green-deep:#103b70;--green-soft:#eaf2fc;--gold:#f59e0b;--ink:#17243a;--muted:#475569;--bg:#ffffff;--surface:#ffffff;--line:#e2e8f0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:var(--green-deep)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.sticky-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.head-in{display:flex;align-items:center;gap:14px;padding:8px 0;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.06rem}
+.brand-mark{display:inline-flex;width:34px;height:34px;border-radius:10px;background:var(--green);color:#fff;align-items:center;justify-content:center}
+.topnav{display:flex;gap:13px;margin-left:auto;flex-wrap:nowrap}
+.topnav a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.86rem;display:inline-flex;align-items:center;min-height:40px;white-space:nowrap}
+.topnav a:hover{color:var(--green-deep)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:12px 22px;min-height:48px;border:0;cursor:pointer}
+.btn:hover{background:var(--green-deep)}
+.btn.gold{background:var(--gold);color:#231a00}
+.nav-toggle{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);cursor:pointer;font-size:1.15rem}
+.mobile-nav{display:none;border-top:1px solid var(--line);padding:8px 0 14px}
+.mobile-nav a{display:flex;align-items:center;min-height:48px;text-decoration:none;color:var(--ink);font-weight:600;padding:0 4px}
+.mobile-nav.open{display:block}
+@media(max-width:980px){.topnav{display:none}.nav-toggle{display:inline-flex;align-items:center;justify-content:center}}
+main{padding:34px 0 10px}
+.crumb{font-size:.9rem;color:var(--muted);margin-bottom:14px}
+.crumb a{text-decoration:none}
+.page-head h1{font-size:2rem;line-height:1.25;margin:0 0 10px}
+.page-head p{color:var(--muted);max-width:720px;margin:0}
+.post{max-width:780px;margin:0 auto}
+.post h1{font-size:2.05rem;line-height:1.28;margin:6px 0 10px}
+.post-date{color:var(--muted);font-size:.93rem;margin-bottom:18px}
+.cover{width:100%;height:auto;border-radius:16px;display:block}
+.cover-cap{font-size:.86rem;color:var(--muted);text-align:center;margin:8px 0 22px}
+.post-body p{margin:0 0 16px;font-size:1.04rem;line-height:1.8}
+.post-body h2{font-size:1.45rem;line-height:1.35;color:var(--green-deep);margin:34px 0 14px}
+.post-body h3{font-size:1.18rem;line-height:1.4;margin:26px 0 10px}
+.post-body a{font-weight:600}
+.demo-link{display:block;background:var(--green-soft);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 18px;text-decoration:none;font-weight:700}
+.cta-box{background:var(--green-soft);border:1px solid var(--line);border-radius:16px;padding:22px;margin:30px 0 8px;text-align:center}
+.cta-box h2{margin:0 0 8px;font-size:1.3rem;color:var(--green-deep)}
+.cta-box p{margin:0 0 16px;color:var(--ink)}
+.cta-box .row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.back-list{display:inline-block;margin-top:26px;font-weight:700;text-decoration:none}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:22px;margin:26px 0 10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
+.card:hover{box-shadow:0 14px 30px -18px rgba(21,86,160,.35)}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card .in{padding:18px}
+.card .d{font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.card h2{font-size:1.16rem;line-height:1.4;margin:0 0 8px}
+.card p{font-size:.95rem;color:var(--muted);margin:0 0 12px}
+.card .more{font-weight:700;color:var(--green-deep)}
+footer{margin-top:44px;background:#17243a;color:#dbeafe;padding:36px 0 30px}
+.foot{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+@media(max-width:760px){.foot{grid-template-columns:1fr}}
+footer .brand{color:#fff}
+footer p{font-size:.93rem;color:#cbd5e1}
+footer p a{color:#fff}
+.foot-links{display:grid;gap:2px;font-size:.94rem;align-content:start}
+.foot-links a{color:#dbeafe;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:48px}
+.foot-links a:hover{text-decoration:underline}
+.foot-links a.foot-top-link{display:none}
+@media(max-width:759px){.foot-links a.foot-top-link{display:inline-flex}#backTopPill{display:none}}
+.sticky-cta{display:none}
+@media(max-width:759px){.sticky-cta{display:flex;gap:10px;position:fixed;left:10px;right:10px;bottom:10px;z-index:9998}}
+.sticky-cta .btn{flex:1;padding:12px 8px;font-size:.92rem}
+.sc-zalo{background:#0068ff}
+.quick-contact-bar{position:fixed;right:18px;bottom:18px;z-index:9998;display:flex;flex-direction:column;gap:10px}
+@media(max-width:759px){.quick-contact-bar{display:none}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Bảng size và màu trên web: giảm hỏi size, giảm đổi trả","image":"https://webkhoinguon.com/chinh-sach-giao-hang-chu-shop-dong-goi-don.jpg","datePublished":"2026-12-14","dateModified":"2026-12-14","author":{"@type":"Organization","name":"Web Khởi Nguồn","url":"https://webkhoinguon.com"},"publisher":{"@type":"Organization","name":"Web Khởi Nguồn","url":"https://webkhoinguon.com"},"mainEntityOfPage":"https://webkhoinguon.com/trang-chinh-sach-giao-hang-tren-web-shop-nho.html"}
+</script>
+</head>
+<body id="top">
+<header class="sticky-head"><div class="wrap"><div class="head-in"><a class="brand" href="index.html"><span>WEB KHỞI NGUỒN</span></a><nav class="topnav" aria-label="Điều hướng chính"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav><button class="nav-toggle" id="navToggle" aria-label="Mở menu">☰</button></div><nav class="mobile-nav" id="mobileNav" aria-label="Menu điện thoại"><a href="index.html">Trang chủ</a><a href="index.html#dich-vu.html">Dịch vụ</a><a href="index.html#kho-giao-dien.html">Kho giao diện</a><a href="website-nang-cap.html">Gói web cao cấp</a><a href="index.html#kien-thuc.html">Bài viết</a><a href="index.html#gioi-thieu.html">Giới thiệu</a><a href="index.html#tim-hieu-them.html">Tìm hiểu thêm về chúng tôi</a></nav></div></header>
+<main class="wrap">
+<div class="crumb"><a href="index.html">Trang chủ</a> › <a href="index.html#kien-thuc.html">Bài viết</a> › Trang chính sách giao hàng trên web shop nhỏ giúp khách tự tính phí và thời gian</div>
+<article class="post">
+  <h1>Trang chính sách giao hàng trên web shop nhỏ giúp khách tự tính phí và thời gian</h1>
+  <div class="post-date">📅 Đăng ngày 22/12/2026 — Web Khởi Nguồn</div>
+  <img class="cover" src="chinh-sach-giao-hang-chu-shop-dong-goi-don.jpg" alt="Chủ shop nữ người Việt Nam đóng gói kiện hàng giấy trơn tại quầy shop nhỏ sáng sủa">
+  <p class="cover-cap">Ảnh minh họa: trang chính sách giao hàng ghi rõ phạm vi, thời gian và phí ship để khách tự tính trước khi đặt.</p>
+  <div class="post-body">
+
+<p>Khách xem sản phẩm trên web của bạn, ưng mẫu, ưng giá, rồi dừng lại ở một câu hỏi rất thực tế: ship về chỗ mình mất bao lâu, phí bao nhiêu. Họ nhắn hỏi, bạn đang đóng hàng, đang chạy giao, hoặc đang trả lời một khách khác nên trả lời chậm vài chục phút. Trong lúc chờ, khách mở thêm một shop khác, thấy shop đó ghi sẵn thời gian giao dự kiến theo khu vực và cách tính phí ngay trên trang sản phẩm, họ đặt luôn bên đó. Đơn mất không phải vì hàng của bạn kém hay giá của bạn cao, mà vì thông tin giao hàng nằm trong đầu bạn và trong lịch sử tin nhắn, thay vì nằm sẵn trên web để khách tự đọc và tự tính.</p>
+
+<p>Mình viết bài này về trang chính sách giao hàng trên web của shop nhỏ. Đây là trang ghi rõ shop giao tới đâu, xử lý đơn trong bao lâu, hàng đi mất thêm bao lâu, phí tính theo khu vực và cân nặng ra sao, khách có được kiểm hàng khi nhận hay không, giao không thành công thì xử lý thế nào, hàng dễ vỡ hoặc hàng cần giữ lạnh có điều kiện riêng gì. Trang này trả lời nhóm câu hỏi lặp lại nhiều nhất của bán hàng online trước cả khi khách nhắn tin. Nó giúp khách quyết định bằng con số rõ ràng và giúp bạn bớt nhiều lượt nhắn hỏi lặp lại mỗi tuần.</p>
+
+<h2>Gốc rễ: phí ship và thời gian giao là phần khách tính vào quyết định mua</h2>
+
+<p>Khi khách cân nhắc một đơn hàng, họ không chỉ nhìn giá sản phẩm. Họ cộng trong đầu giá hàng cộng phí ship, rồi so tổng số tiền phải trả với thời gian phải chờ và mức độ chắc chắn nhận được hàng đúng hẹn. Một món hàng rẻ hơn vài chục nghìn nhưng phí ship mơ hồ, thời gian giao không ai nói rõ, thường thua một món hàng giá nhỉnh hơn nhưng ghi sẵn giao nội thành trong một tới hai ngày làm việc, tỉnh xa ba tới năm ngày làm việc, phí tính theo bảng khu vực. Sự mơ hồ khiến khách tự cộng thêm rủi ro vào đơn hàng của bạn, và rủi ro luôn làm quyết định mua chậm lại hoặc biến mất.</p>
+
+<p>Gốc rễ thứ hai nằm ở thói quen trả lời miệng theo từng trường hợp. Hôm nay bạn báo khách ở tỉnh gần là hai ngày, tuần sau bận đóng hàng bạn lại báo ba ngày, khách cũ quay lại thấy con số khác lần trước liền sinh nghi ngờ. Phí ship cũng vậy, báo theo cảm tính từng đơn khiến khách so sánh với bạn bè cùng mua một món mà phí khác nhau. Mỗi trường hợp khó phát sinh lại thành một cuộc tranh luận mới vì chưa có quy định ghi sẵn. Trang chính sách giao hàng biến những câu trả lời miệng thành một văn bản cố định, khách đọc trước khi đặt, bạn dựa vào đó mà xử lý khi có phát sinh, hai bên cùng nhìn một mốc chung thay vì tranh nhau nhớ lại lời đã nói trong tin nhắn.</p>
+
+<h2>8 phần trang chính sách giao hàng cần ghi rõ để khách tự tính được</h2>
+
+<h3>1. Phạm vi giao hàng: giao tới đâu, nơi nào chưa giao được</h3>
+<p>Phần đầu tiên cần trả lời thẳng: shop giao toàn quốc hay chỉ một số tỉnh thành, có giao tới huyện xã vùng xa hay không, có giao ra đảo, khu vực biên giới, khu công nghiệp, bệnh viện, trường học với điều kiện riêng nào không. Ghi theo cách khách tự đối chiếu được với địa chỉ của mình, ví dụ chia thành nội thành nơi shop đặt kho, các tỉnh lân cận, các tỉnh còn lại và khu vực xa trung tâm. Nơi nào đơn vị vận chuyển không tới được tận nhà mà khách phải ra điểm nhận, ghi rõ ngay từ đầu để khách chủ động sắp xếp. Phạm vi ghi càng cụ thể, càng ít đơn bị hủy giữa chừng vì lý do shop không giao tới nơi khách ở, một lý do hủy đơn gây thất vọng lớn hơn nhiều so với việc biết trước ngay từ lúc xem hàng.</p>
+
+<h3>2. Tách rõ thời gian xử lý đơn và thời gian vận chuyển</h3>
+<p>Nhiều shop ghi một con số duy nhất kiểu giao trong ba ngày, nhưng ba ngày đó tính từ lúc khách đặt, lúc shop xác nhận, hay lúc hàng rời kho thì khách không biết. Cách ghi rõ ràng là tách hai đoạn. Đoạn một là thời gian xử lý: shop xác nhận đơn, đóng gói và bàn giao cho đơn vị vận chuyển trong bao nhiêu giờ hoặc bao nhiêu ngày làm việc, đơn đặt sau mấy giờ thì chuyển sang hôm sau, cuối tuần và ngày lễ có xử lý hay không. Đoạn hai là thời gian vận chuyển dự kiến theo khu vực sau khi hàng đã rời kho. Ví dụ minh họa cách trình bày: xử lý trong một ngày làm việc, nội thành thêm một tới hai ngày, tỉnh gần hai tới ba ngày, tỉnh xa ba tới năm ngày. Hai đoạn tách bạch giúp khách hiểu vì sao đặt tối thứ sáu thì đầu tuần sau mới nhận, và giúp bạn giải thích chậm trễ đúng đoạn đang chậm thay vì nhận lỗi chung chung.</p>
+
+<img class="cover" src="chinh-sach-giao-hang-khach-xem-dien-thoai.jpg" alt="Khách hàng nữ người Việt Nam ngồi tại nhà cầm điện thoại màn hình trắng trống, xem chính sách giao hàng trước khi đặt">
+<p class="cover-cap">Ảnh minh họa: khách tự đọc phạm vi, thời gian và phí giao hàng trên web trước khi nhắn đặt đơn.</p>
+
+<h3>3. Phí giao hàng theo khu vực và cân nặng, kèm điều kiện miễn phí nếu có</h3>
+<p>Phí ship cần một bảng hoặc một cách tính khách tự áp được: phí cơ bản theo khu vực cho kiện dưới một mức cân nặng nhất định, phần cân nặng vượt mức tính thêm bao nhiêu cho mỗi nấc, hàng cồng kềnh tính theo kích thước ra sao nếu shop có bán loại hàng đó. Nếu có chính sách miễn phí hoặc giảm phí cho đơn đạt một giá trị nhất định, ghi rõ giá trị đơn tối thiểu, áp dụng cho khu vực nào, có cộng dồn với khuyến mãi khác hay không và thời gian áp dụng. Trường hợp phí cuối cùng chỉ chốt được sau khi cân kiện hàng thật, ghi rõ con số trên web là phí dự kiến và shop sẽ báo lại trước khi gửi nếu chênh lệch, khách đồng ý mới giao. Sự rõ ràng này gỡ đúng nỗi lo lớn nhất ở bước thanh toán, vì khách sợ nhất là đặt xong mới biết phí đội lên ngoài dự tính.</p>
+
+<h3>4. Kiểm hàng khi nhận: được mở tới mức nào, trong bao lâu</h3>
+<p>Khách mua online luôn lo nhận phải hàng sai mẫu, thiếu món hoặc hư hỏng trong lúc vận chuyển. Trang chính sách cần ghi khách có được kiểm hàng trước khi thanh toán hay không, kiểm ở mức xem bên ngoài kiện, mở kiện đối chiếu số lượng và mẫu mã, hay được thử chức năng cơ bản. Ghi kèm cách xử lý khi phát hiện sai lệch ngay tại chỗ: chụp ảnh kiện hàng và sản phẩm, giữ nguyên bao bì, liên hệ shop trong thời gian bao lâu kể từ lúc nhận để được đổi hoặc gửi bổ sung. Ngay trong trang giao hàng cần có mốc thời gian báo sự cố và đầu mối liên hệ để khách biết làm gì khi mở kiện, giúp hai bên xử lý theo trình tự thay vì tranh luận trước cửa nhà.</p>
+
+<h3>5. Giao không thành công và giao lại: số lần, phí phát sinh</h3>
+<p>Không ít đơn giao tới nơi nhưng khách vắng nhà, điện thoại không liên lạc được, địa chỉ ghi thiếu thông tin. Trang chính sách nên ghi shop và đơn vị vận chuyển sẽ liên hệ lại bao nhiêu lần, trong bao nhiêu ngày, khách cần làm gì để hẹn lại giờ nhận, và trường hợp nào đơn bị hoàn về kho. Nếu giao lại phát sinh thêm phí, ghi rõ ai chịu khoản phí đó trong từng tình huống: lỗi do shop ghi sai địa chỉ thì shop chịu, khách hẹn lại nhiều lần ngoài khung đã thỏa thuận thì tính thế nào. Ghi sẵn những điều này nghe có vẻ cứng, nhưng thực tế nó bảo vệ cả hai bên: khách biết mình cần để ý điện thoại trong khung giờ giao dự kiến, shop có căn cứ xử lý những đơn hoàn lặp lại gây tốn phí vận chuyển hai chiều.</p>
+
+<h3>6. Hàng dễ vỡ, hàng lạnh và hàng có điều kiện giao riêng</h3>
+<p>Mỗi nhóm hàng đặc thù cần một đoạn riêng. Hàng dễ vỡ như thủy tinh, gốm sứ, đồ điện tử ghi rõ cách đóng gói chống sốc, có dán cảnh báo bên ngoài kiện hay không, khách cần quay hoặc chụp lại tình trạng kiện khi nhận nếu thấy móp méo. Hàng cần giữ lạnh hoặc thực phẩm tươi ghi rõ chỉ giao trong phạm vi nào, khung giờ giao nào, đóng thùng giữ nhiệt kèm đá gel ra sao, khách vắng nhà thì hàng xử lý thế nào vì không thể để ngoài cửa nhiều giờ. Những đoạn này cho khách thấy shop hiểu đặc tính hàng mình bán và giảm khiếu nại vì khách đã biết cách phối hợp từ lúc đặt.</p>
+
+<img class="cover" src="chinh-sach-giao-hang-giao-tan-noi.jpg" alt="Nhân viên giao hàng nam người Việt Nam trao kiện hàng giấy trơn cho khách hàng nữ tại cửa nhà">
+<p class="cover-cap">Ảnh minh họa: quy định kiểm hàng, giao lại và hàng đặc thù ghi sẵn giúp buổi giao nhận diễn ra theo trình tự rõ ràng.</p>
+
+<h3>7. Cập nhật chính sách khi đổi đơn vị vận chuyển hoặc đổi bảng phí</h3>
+<p>Chính sách giao hàng chỉ đáng tin khi nó khớp với cách shop đang vận hành thật. Khi đổi đơn vị vận chuyển, đổi bảng phí, mở thêm khu vực giao hoặc tạm ngưng giao một tuyến nào đó vào dịp cao điểm, trang chính sách cần được sửa trong cùng đợt thay đổi, kèm dòng ngày cập nhật gần nhất ở cuối trang. Đơn đã đặt trước thời điểm thay đổi áp dụng theo chính sách lúc khách đặt, ghi rõ nguyên tắc này để khách yên tâm. Vào dịp lễ Tết, một đoạn thông báo ngắn về lịch nhận đơn và thời gian giao dự kiến đặt ngay đầu trang sẽ giảm nhiều tin nhắn hỏi hàng tới kịp không.</p>
+
+<h3>8. Cách diễn đạt thời gian giao: khoảng dự kiến, không hứa ngày tuyệt đối</h3>
+<p>Thời gian vận chuyển phụ thuộc vào đơn vị vận chuyển, thời tiết, giao thông và lịch trình tuyến giao, những yếu tố shop không kiểm soát trọn vẹn. Vì vậy trang chính sách nên diễn đạt bằng khoảng thời gian dự kiến theo khu vực, kèm câu giải thích ngắn rằng đây là mốc ước tính trong điều kiện bình thường và shop sẽ chủ động thông báo khi đơn chậm hơn dự kiến. Hứa một ngày giao tuyệt đối cho mọi đơn nghe rất hấp dẫn lúc bán, nhưng chỉ cần một lần chậm do bên thứ ba, lời hứa đó biến thành lý do khách mất niềm tin và đánh giá thấp shop. Diễn đạt bằng khoảng dự kiến kèm cam kết thông báo khi chậm là cách giữ uy tín bền hơn: khách được chuẩn bị tâm lý theo khoảng thời gian, và khi có chậm trễ, họ nhận tin từ shop trước khi phải tự đi hỏi. Với đơn khách cần gấp cho một dịp cụ thể, ghi thêm hướng dẫn nhắn tin cho trang để shop kiểm tra khả năng giao nhanh theo từng trường hợp, thay vì hứa chung cho tất cả.</p>
+
+<h2>Hai nhóm khách đọc trang giao hàng, hai cách ra quyết định khác nhau</h2>
+
+<p>Nhóm thứ nhất là khách cần hàng đúng dịp: quà tặng, đồ dùng cho sự kiện, hàng thay thế khi món cũ hỏng. Với nhóm này, thời gian là yếu tố quyết định trước cả giá, họ đọc trang giao hàng để tính ngược từ ngày cần hàng tới ngày phải đặt. Khoảng thời gian dự kiến rõ ràng theo khu vực, mốc giờ chốt đơn trong ngày và thông báo dịp cao điểm là những thông tin giúp họ đặt sớm và đặt đúng. Nhóm thứ hai là khách so sánh tổng chi phí giữa vài shop: họ cộng giá hàng với phí ship, cân nhắc điều kiện miễn phí giao hàng và quyền kiểm hàng khi nhận. Bảng phí theo khu vực và cân nặng, điều kiện miễn phí ghi minh bạch giúp nhóm này tự tính ra con số cuối cùng mà không cần nhắn hỏi từng shop. Khách đọc xong thường hỏi thẳng vào việc đặt đơn, thay vì vòng lặp hỏi ship bao lâu, phí bao nhiêu.</p>
+
+<h2>Web 686.000đ thì làm được trang chính sách giao hàng tới đâu, và không làm được gì</h2>
+
+<p>Nghe giá làm web rẻ, nhiều chủ shop nghi ngờ chất lượng, nghi ngờ đó hợp lý nếu chưa rõ cơ chế. Gói web 686.000đ của Web Khởi Nguồn rẻ được vì quy trình đã đóng gói sẵn: mẫu giao diện theo ngành, cấu trúc trang sản phẩm, trang chính sách giao hàng, trang câu hỏi thường gặp, trang giới thiệu dùng lại được cho nhiều shop, chi phí nằm ở việc đưa sản phẩm thật, bảng phí thật, phạm vi giao thật của shop bạn vào khung đã kiểm chứng, thay vì thiết kế và lập trình lại từ đầu cho từng khách. Bạn xem trước các mẫu trong <a href="mau-web.html">thư viện mẫu web</a> và chi tiết gói ở trang <a href="bai-chi-phi.html">bảng giá</a> trước khi quyết định, ưng mẫu nào làm mẫu đó. Trang chính sách giao hàng cũng nên liên kết hai chiều với <a href="trang-cau-hoi-thuong-gap-tren-web-shop-giam-nhan-hoi-lap.html">trang câu hỏi thường gặp</a> để khách đọc một nơi là nắm đủ các mốc quan trọng.</p>
+
+<p>Nói thẳng phần web không làm được: trang chính sách không rút ngắn thời gian chạy của đơn vị vận chuyển, không xóa được chậm trễ do thời tiết hay cao điểm, không hứa hẹn vị trí trên Google và không tự biến một bảng phí chưa hợp lý thành bảng phí khách chấp nhận. Phạm vi giao, thời gian xử lý, bảng phí theo khu vực và cân nặng, quy định kiểm hàng phải xuất phát từ vận hành thật của shop bạn, bên làm web giúp trình bày cho rõ ràng, dễ tra cứu trên điện thoại, đặt liên kết ở chân trang, trang sản phẩm và bước đặt hàng để khách tìm thấy đúng lúc cần. Ghi thời gian giao nhanh hơn khả năng thật hoặc phí thấp hơn mức sẽ thu là cách nhanh nhất tạo khiếu nại, vì khách đối chiếu lời ghi trên web với trải nghiệm nhận hàng thật. Mức độ chi tiết phụ thuộc quy mô từng shop, cần trao đổi cụ thể trước khi làm.</p>
+
+<h2>Cách tự kiểm tra trang chính sách giao hàng trong mười lăm phút</h2>
+
+<p>Đóng vai một khách ở tỉnh xa chưa từng mua của shop, chỉ dùng điện thoại, mở trang chính sách giao hàng và tự trả lời bốn câu: shop có giao tới chỗ mình không, đặt hôm nay thì khoảng ngày nào nhận được, phí ship cho món mình định mua là bao nhiêu, nhận hàng có được kiểm trước khi trả tiền không. Nếu bốn câu đó trả lời được trong vòng hai phút mà không cần nhắn hỏi, trang đang làm đúng việc. Tiếp theo, đối chiếu từng con số trên trang với vận hành hiện tại: bảng phí còn khớp bảng phí của đơn vị vận chuyển đang dùng không, thời gian xử lý còn đúng với nhịp đóng hàng hiện tại không, khu vực tạm ngưng giao có được ghi không. Rồi thử tình huống khó và kiểm tra liên kết tới trang có ở chân trang, gần nút đặt hàng hay không. Mỗi mục sửa xong là một nhóm tin nhắn hỏi lặp lại được giảm xuống.</p>
+
+<h2>Kết lại</h2>
+
+<p>Quay lại khách đang cầm điện thoại, ưng sản phẩm rồi dừng lại vì chưa biết ship bao lâu và phí bao nhiêu. Nếu web của bạn có một trang chính sách giao hàng ghi rõ phạm vi giao, tách bạch thời gian xử lý với thời gian vận chuyển, bảng phí theo khu vực và cân nặng, quy định kiểm hàng, giao lại, hàng dễ vỡ và hàng lạnh, kèm khoảng thời gian dự kiến diễn đạt trung thực, phần lớn câu hỏi của khách đã được trả lời trước khi cuộc trò chuyện bắt đầu. Tin nhắn bạn nhận được khi đó đi thẳng vào việc chốt đơn, thay vì vòng hỏi đáp về ship kéo dài rồi khách lặng lẽ sang shop khác. Khi cần trao đổi trường hợp đặc biệt, khách chỉ cần nhắn tin cho trang của shop để được kiểm tra theo đơn cụ thể, còn những thông tin chung đã có sẵn trên web cho mọi khách tự đọc bất cứ lúc nào.</p>
+
+  </div>
+  <div class="cta-box">
+    <h2>Muốn web shop có trang chính sách giao hàng rõ ràng, giảm nhắn hỏi ship?</h2>
+    <p>Nhắn tin cho trang Web Khởi Nguồn để xem mẫu theo ngành và trao đổi nhu cầu của shop bạn — trọn gói 686.000đ, xem mẫu trước khi quyết định.</p>
+    <div class="row">
+      <a class="btn" href="mau-web.html">Xem thư viện mẫu web</a>
+      <a class="btn gold" href="website-nang-cap.html">Đặt làm web 686.000đ</a>
+    </div>
+  </div>
+  <a class="back-list" href="index.html#kien-thuc.html">← Quay lại danh sách bài viết</a>
+</article>
+
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span>Web Khởi Nguồn</span></a>
+      <p>Dịch vụ làm website - Landingpage trọn gói 686.000đ cho cửa hàng, dịch vụ và doanh nghiệp nhỏ tại Việt Nam. Trang web chính thức: <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a> — thuộc hệ sinh thái tăng tương tác mạng xã hội tại <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>.</p>
+    </div>
+    <nav class="foot-links" aria-label="Liên kết chân trang">
+      <a href="trang-chinh-sach-giao-hang-tren-web-shop-nho.html" class="foot-top-link" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆ Lên đầu trang</a>
+      <a href="website-nang-cap.html">Gói bao gồm</a>
+      <a href="index.html#gioi-thieu.html">Ai cần website?</a>
+      <a href="bai-chi-phi.html">Bảng giá</a>
+      <a href="mau-web.html">Mẫu web</a>
+      <a href="website-nang-cap.html">Đặt làm web</a>
+      <a href="index.html#gioi-thieu.html">Giới thiệu</a>
+      <a href="index.html#kien-thuc.html">Bài viết</a>
+      <a href="chinh-sach-bao-hanh.html">Chính sách bảo hành</a>
+      <a href="https://webkhoinguon.com" target="_blank" rel="noopener">webkhoinguon.com</a>
+      <a href="https://viettuongtac.com" target="_blank" rel="noopener">viettuongtac.com</a>
+    </nav>
+  </div>
+</footer>
+<div class="sticky-cta">
+  <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener" aria-label="Chat Zalo tư vấn">💬 Chat Zalo Tư Vấn</a>
+  <a class="btn gold" href="website-nang-cap.html" aria-label="Đăng ký làm web 686.000đ">⚡ Đăng Ký 686k</a>
+</div>
+<div class="quick-contact-bar">
+  <a class="btn sc-zalo" href="https://zalo.me/84868895144" target="_blank" rel="noopener">💬 Chat Zalo 0868.895.144</a>
+  <a class="btn gold" href="website-nang-cap.html">⚡ Giữ suất 686k</a>
+</div>
+<a id="backTopPill" href="trang-chinh-sach-giao-hang-tren-web-shop-nho.html" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="position:fixed;left:16px;bottom:16px;z-index:9999;background:#103b70;color:#fff;padding:10px 16px;border-radius:999px;font-size:.9rem;font-weight:700;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)">⬆ Lên đầu trang</a>
+<script>
+document.getElementById('navToggle').addEventListener('click',function(){document.getElementById('mobileNav').classList.toggle('open');});
+</script>
+</body>
+</html>
