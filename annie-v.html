@@ -81,69 +81,13 @@ footer{background:#111;color:#fff;padding:36px 5%}.foot{max-width:none;margin:0;
 .nh-band{width:calc(100% + 10vw);margin:48px 0 0 -5vw;padding:52px 5vw;background:#17130f;color:#fff}
 .nh-band .lead{color:#eadfce}.nh-faq button{display:block;width:100%;text-align:left;background:#fff;border:1px solid #eadfce;border-radius:16px;padding:18px;margin:10px 0;font-weight:700}
 @media(max-width:640px){.nh-hero{grid-template-columns:1fr;padding:36px 5vw}.nh-hero img{height:420px}.nh-grid3{grid-template-columns:1fr}.nh-sec{padding:32px 0 4px}}
-@media(min-width:641px){.hero img{height:640px;object-fit:contain;object-position:center;background:#f3e9dc}}</style></head><body>
+@media(min-width:641px){.hero img{height:640px;object-fit:contain;object-position:center;background:#f3e9dc}}#page-home{width:calc(100% + 10vw);margin-left:-5vw}@media(max-width:640px){#page-home{width:calc(100% + 8vw);margin-left:-4vw}}</style></head><body>
 <div class="topstick"><div class="topmarquee" aria-label="Sản phẩm Annie&V"><div class="topmarquee-track" id="topMarquee"></div></div>
 <header><div class="nav"><a class="logo" href="#home" onclick="go('home')">ANNIE &amp; V<small>FASHION DESIGN</small></a>
 <nav class="menu"><a href="#home" onclick="go('home')">Trang chủ</a><a href="#ban-hang" onclick="go('shop')">Bán hàng</a><a href="#cat-dam" onclick="showCat('dam')">Đầm/Váy</a><a href="#cat-ao" onclick="showCat('ao')">Áo</a><a href="#cat-quan" onclick="showCat('quan')">Quần/Chân váy</a><a href="#cat-set" onclick="showCat('set')">Set</a><a href="#collection" onclick="go('collection')">Bộ sưu tập</a><a href="#about" onclick="go('about')">Giới thiệu</a><a href="#blog" onclick="go('blog')">Bài viết</a><a href="#faq" onclick="go('faq')">Hỏi đáp</a><a href="#policy" onclick="go('policy')">Chính sách &amp; Bảo mật</a><a href="#contact" onclick="go('contact')">Liên hệ</a></nav>
 <div class="actions"><button class="iconbtn" onclick="go('cart')">Giỏ hàng (<span id="cartCount">0</span>)</button></div></div></header></div>
 <main>
-<section class="page" id="page-home">
-<div class="nh-hero"><div><div class="eyebrow">Bộ sưu tập Annie&amp;V · Thiết kế thời trang nữ</div>
-<h1>Đừng để đồ công sở biến nàng thành phiên bản “già trước tuổi”</h1>
-<p class="lead">Annie&amp;V mang đến đầm linen, áo dài cách tân, set phối sẵn và trang phục thanh lịch cho nàng đi làm, dự tiệc, dạo phố. Xem đủ 47 sản phẩm thật, chọn mẫu/màu và size ngay trên website.</p>
-<button class="btn alt" onclick="go('shop')">Khám phá bộ sưu tập mới</button>
-<button class="btn" onclick="openSizeAssistant()">Trợ lý chọn size</button>
-<a class="btn" href="https://zalo.me/0934089300" target="_blank">Nhắn Zalo 0934089300</a>
-<p class="meta">Bản xem trước v35 · Bán online toàn quốc · 4.7/5 từ 34 đánh giá Shopee · 13,1k người theo dõi</p></div>
-<div><img id="nhHeroImg" alt="Thời trang Annie&V"></div></div>
-
-<div class="nh-sec"><div class="eyebrow">Vì sao nàng chọn Annie&amp;V</div><h2>Thanh lịch, tôn dáng, dễ mặc mỗi ngày</h2>
-<div class="nh-grid3">
-<div class="nh-box"><h3>Tôn dáng phụ nữ Việt</h3><p class="lead">Phom dáng thanh lịch, nhiều mẫu/màu và size S–XL để nàng chọn đúng vóc dáng.</p><button class="btn light" onclick="showCat('dam')">Xem đầm/váy</button></div>
-<div class="nh-box"><h3>Hình thật, chọn mẫu rõ ràng</h3><p class="lead">Mỗi sản phẩm có thư viện hình thật; bấm mẫu/màu là hình chính đổi đúng mẫu đó.</p><button class="btn light" onclick="go('shop')">Xem 47 sản phẩm</button></div>
-<div class="nh-box"><h3>Đặt hàng đơn giản</h3><p class="lead">Nàng chọn sản phẩm, mẫu/màu, size rồi đặt hàng; shop đóng gói và gửi hàng.</p><button class="btn light" onclick="go('policy')">Chính sách &amp; Bảo mật</button></div>
-</div></div>
-
-<div class="nh-sec"><div class="eyebrow">Lựa chọn theo nhu cầu</div><h2>Bộ sưu tập dành riêng cho nàng</h2>
-<div class="nh-grid3" id="nhCats"></div></div>
-
-<div class="nh-sec"><div class="eyebrow">Trợ lý size thông minh</div><h2>Tìm size vừa vặn trong vài giây</h2>
-<p class="lead">Nhập chiều cao và cân nặng, trợ lý gợi ý size phù hợp để nàng tự tin đặt hàng online.</p>
-<button class="btn alt" onclick="openSizeAssistant()">Đo size tự động</button>
-<button class="btn" onclick="go('size')">Bảng chọn size</button></div>
-
-<div class="nh-sec"><div class="eyebrow">Must-have items</div><h2>Sản phẩm được yêu thích</h2>
-<div class="grid" id="featuredGrid"></div>
-<p><button class="btn alt" onclick="go('shop')">Xem tất cả 47 sản phẩm</button></p></div>
-
-<div class="nh-sec"><div class="eyebrow">Đặc quyền khách hàng</div><h2>Trải nghiệm mua sắm cá nhân hóa</h2>
-<div class="nh-grid3">
-<div class="nh-box"><h3>Tư vấn chọn mẫu</h3><p class="lead">Chưa biết mặc gì cho dịp của mình, nàng nhắn Zalo để shop tư vấn mẫu phù hợp.</p><a class="btn light" href="https://zalo.me/0934089300" target="_blank">Nhắn Zalo</a></div>
-<div class="nh-box"><h3>Thanh toán linh hoạt</h3><p class="lead">Website hỗ trợ VietQR, MoMo và thanh toán khi nhận hàng theo thông tin shop xác nhận.</p><button class="btn light" onclick="go('policy')">Xem chính sách</button></div>
-<div class="nh-box"><h3>Giao hàng toàn quốc</h3><p class="lead">Shop bán online và gửi hàng qua đơn vị vận chuyển; phí ship báo rõ khi đặt hàng.</p><button class="btn light" onclick="go('faq')">Hỏi đáp giao hàng</button></div>
-</div></div>
-
-<div class="nh-sec"><div class="eyebrow">Về Annie&amp;V</div><h2>Nét thanh lịch bắt đầu từ sự thoải mái</h2>
-<p class="lead">Annie&amp;V — Fashion Design, thời trang nữ thanh lịch với đầm, áo, set, quần và chân váy cho nàng mặc đi làm không già, dự tiệc vẫn sang.</p>
-<button class="btn alt" onclick="go('about')">Câu chuyện Annie&amp;V</button>
-<button class="btn" onclick="go('collection')">Bộ sưu tập</button>
-<button class="btn" onclick="go('blog')">Bài viết phối đồ</button></div>
-
-<div class="nh-sec"><div class="eyebrow">Phản hồi thật</div><h2>4.7/5 từ 34 đánh giá trên Shopee</h2>
-<p class="lead">Annie&amp;V được 13,1k người theo dõi trên Shopee. Nàng xem sản phẩm thật, giá thật và đặt hàng trực tiếp trên website.</p>
-<button class="btn alt" onclick="go('shop')">Mua sắm ngay</button></div>
-
-<div class="nh-sec nh-faq"><div class="eyebrow">Giải đáp do dự</div><h2>Câu hỏi thường gặp</h2>
-<button onclick="go('faq')">Đặt hàng trên website như thế nào?</button>
-<button onclick="go('faq')">Chọn size mua đồ online sao cho vừa?</button>
-<button onclick="go('faq')">Phí vận chuyển và thanh toán thế nào?</button>
-<button onclick="go('faq')">Đổi size hoặc sản phẩm lỗi thì sao?</button></div>
-
-<div class="nh-band"><div class="eyebrow">Annie&amp;V Fashion Design</div><h2>Sẵn sàng nâng tầm tủ đồ của nàng?</h2>
-<p class="lead">Xem 47 sản phẩm, chọn mẫu yêu thích hoặc nhắn Zalo 0934089300 để được tư vấn.</p>
-<button class="btn alt" onclick="go('shop')">Xem sản phẩm</button>
-<a class="btn" href="https://zalo.me/0934089300" target="_blank">Nhắn Zalo 0934089300</a></div>
-</section>
+<section class="page" id="page-home"><iframe id="mauHome" src="https://webkhoinguon.com/mau-moi-10/mau-01-thoi-trang-nu.html" title="Trang chủ Annie&V" style="width:100%;border:0;display:block;min-height:100vh;background:#fff" loading="eager"></iframe></section>
 <section class="page" id="page-shop">
  <div class="hero"><div><div class="eyebrow">Thời trang nữ thanh lịch · Bán online</div><h1>Đẹp nhẹ nhàng,<br>sang trọng mỗi ngày</h1><p class="lead">Annie&amp;V mang đến đầm, áo, set, quần và chân váy nữ thanh lịch. Xem đủ 47 sản phẩm, chọn mẫu/màu và size, đặt hàng online tiện lợi.</p>
  <button class="btn alt" onclick="showCat('all')">Xem 47 sản phẩm</button> <a class="btn" href="https://zalo.me/0934089300" target="_blank">Nhắn Zalo 0934089300</a> <button class="btn" onclick="openSizeAssistant()">Trợ lý chọn size</button>
@@ -341,4 +285,4 @@ document.getElementById('aboutHeroImg').src=PRODUCTS[9].imgs[0];document.getElem
 document.getElementById('colFavGrid').innerHTML=[0,3,8,9,10,11,13,15].map(i=>card(PRODUCTS[i])).join('');
 (function(){let track=document.getElementById('topMarquee');if(!track||typeof PRODUCTS==='undefined')return;let items=[],total=0,paused=false,last=0;PRODUCTS.forEach(function(p){let a=document.createElement('a');a.className='mqitem';a.href='#sp-'+p.id;a.textContent=p.name;let d=document.createElement('span');d.className='mqdot';d.textContent='\u2022';a.appendChild(d);a.onclick=function(e){e.preventDefault();detail(p.id)};track.appendChild(a);items.push({el:a,x:0,w:0})});function measure(){total=0;items.forEach(function(it){it.w=Math.ceil(it.el.getBoundingClientRect().width);it.x=total;total+=it.w;it.el.style.transform='translate3d('+it.x+'px,-50%,0)'})}measure();let mq=track.parentElement;mq.addEventListener('mouseenter',function(){paused=true});mq.addEventListener('mouseleave',function(){paused=false;last=0});mq.addEventListener('focusin',function(){paused=true});mq.addEventListener('focusout',function(){paused=false;last=0});if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;function step(ts){if(!last)last=ts;let dt=Math.min(50,ts-last);last=ts;if(!paused&&dt>0){let speed=(window.innerWidth<=640?34:40)*dt/1000;items.forEach(function(it){it.x-=speed;if(it.x+it.w<0)it.x+=total;it.el.style.transform='translate3d('+it.x.toFixed(2)+'px,-50%,0)'})}requestAnimationFrame(step)}requestAnimationFrame(step)})();
 renderCart();go('home');
-</script><a class="zalo-float" href="https://zalo.me/0934089300" target="_blank" rel="noopener" aria-label="Nhắn Zalo Annie&V 0934089300" title="Nhắn Zalo"><span class="zalo-bubble">Zalo</span></a></body></html>
+</script><a class="zalo-float" href="https://zalo.me/0934089300" target="_blank" rel="noopener" aria-label="Nhắn Zalo Annie&V 0934089300" title="Nhắn Zalo"><span class="zalo-bubble">Zalo</span></a><script>(function(){var f=document.getElementById('mauHome');function fit(){try{var d=f.contentDocument;if(!d)return;var h=Math.max(d.documentElement.scrollHeight,d.body?d.body.scrollHeight:0);if(h>0)f.style.height=h+'px'}catch(e){}}function connect(){fit();try{var d=f.contentDocument;if(!d||d.__annieConnected)return;d.__annieConnected=1;d.addEventListener('click',function(e){var a=e.target.closest('a,button');if(!a)return;var t=(a.textContent||'').trim().toLowerCase(),href=(a.getAttribute&&a.getAttribute('href'))||'';var dest=null;if(/xem sản phẩm|khám phá|bộ sưu tập|mua|sản phẩm/.test(t))dest='shop';else if(/size/.test(t))dest='size';else if(/hỏi|câu hỏi|faq/.test(t))dest='faq';else if(/giới thiệu|về /.test(t))dest='about';else if(/liên hệ|zalo/.test(t))dest='contact';if(dest){e.preventDefault();go(dest);window.scrollTo({top:0,behavior:'smooth'})}},true)}catch(e){}}f.addEventListener('load',function(){connect();setTimeout(fit,500);setTimeout(fit,1500)});window.addEventListener('resize',fit)})();</script></body></html>
